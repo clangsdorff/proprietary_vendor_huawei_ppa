@@ -1,0 +1,11 @@
+//
+// SPDX-FileCopyrightText: 2026 Langsdorff
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libcutils_v29_shim",
+    srcs: ["cutils_v29.c"],
+    vendor: true,
+    cflags: ["-Wall", "-Werror"],
+}

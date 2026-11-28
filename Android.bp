@@ -2337,7 +2337,7 @@ cc_prebuilt_library_shared {
                 "libhiion",
                 "libhiai_client",
                 "libhiai_common",
-                "libprotobuf-cpp-full-v29_ppa",
+                "libprotobuf-cpp-full-v29",
                 "libcamera_perftrace",
                 "libhwlog",
                 "libc++",
@@ -3794,7 +3794,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libc++",
-                "libprotobuf-cpp-full-v29_ppa",
+                "libprotobuf-cpp-full-v29",
                 "libc_secshared",
                 "libai_hcs",
                 "libc",
@@ -4171,6 +4171,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libbinderthreadstate_v29",
+                "libcutils_v29_shim",
                 "libc++",
                 "libc",
                 "libm",
@@ -4187,6 +4188,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "libutils",
                 "libbinderthreadstate_v29",
+                "libcutils_v29_shim",
                 "libc++",
                 "libc",
                 "libm",
@@ -4780,7 +4782,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libhiai_client.so",
             ],
             shared_libs: [
-                "libprotobuf-cpp-full-v29_ppa",
+                "libprotobuf-cpp-full-v29",
                 "libhiai_common",
                 "liblog",
                 "libc++",
@@ -4807,12 +4809,12 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libhiai_common.so",
             ],
             shared_libs: [
-                "libprotobuf-cpp-full-v29_ppa",
+                "libprotobuf-cpp-full-v29",
                 "libc_sec",
                 "libmmpa",
                 "liblog",
                 "libc++",
-                "libprotobuf-cpp-lite-v29_ppa",
+                "libprotobuf-cpp-lite-v29",
                 "libc",
                 "libm",
                 "libdl",
@@ -4836,7 +4838,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libhiai_hcs.so",
             ],
             shared_libs: [
-                "libprotobuf-cpp-full-v29_ppa",
+                "libprotobuf-cpp-full-v29",
                 "libc_sec",
                 "libmmpa",
                 "liblog",
@@ -4865,7 +4867,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libhiai_hidl_server.so",
             ],
             shared_libs: [
-                "libprotobuf-cpp-full-v29_ppa",
+                "libprotobuf-cpp-full-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -4901,7 +4903,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libhiai_server.so",
             ],
             shared_libs: [
-                "libprotobuf-cpp-full-v29_ppa",
+                "libprotobuf-cpp-full-v29",
                 "libc_sec",
                 "libmmpa",
                 "liblog",
@@ -5560,7 +5562,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libhidlmemory",
                 "liblog",
-                "libprotobuf-cpp-lite-v29_ppa",
+                "libprotobuf-cpp-lite-v29",
                 "libutils",
                 "libcrypto-v29",
                 "libc_secshared",
@@ -5897,70 +5899,7 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libprotobuf-cpp-full-v29_ppa",
-    stem: "libprotobuf-cpp-full-v29_ppa",
-    owner: "huawei",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libprotobuf-cpp-full-v29.so",
-            ],
-            shared_libs: [
-                "libz",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    prefer: true,
-    soc_specific: true,
-}
 
-cc_prebuilt_library_shared {
-    name: "libprotobuf-cpp-lite-v29_ppa",
-    stem: "libprotobuf-cpp-lite-v29_ppa",
-    owner: "huawei",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libprotobuf-cpp-lite-v29.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libprotobuf-cpp-lite-v29.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "both",
-    check_elf_files: false,
-    prefer: true,
-    soc_specific: true,
-}
 
 cc_prebuilt_library_shared {
     name: "libracoon2",
@@ -9941,7 +9880,7 @@ cc_prebuilt_binary {
                 "android.hardware.neuralnetworks@1.2",
                 "android.hidl.allocator@1.0",
                 "android.hidl.memory@1.0",
-                "libprotobuf-cpp-full-v29_ppa",
+                "libprotobuf-cpp-full-v29",
                 "libhiai_hidl_server",
                 "libai_framework",
                 "libhiai_common",
