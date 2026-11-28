@@ -13870,3 +13870,65 @@ prebuilt_etc {
         "proprietary/vendor/etc/modemConfig/observe_config_encryt.xml",
     ],
 }
+
+cc_prebuilt_binary {
+    name: "android.hardware.keymaster@3.0-service",
+    stem: "android.hardware.keymaster@3.0-service",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/bin/hw/android.hardware.keymaster@3.0-service"],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libbase",
+                "libutils",
+                "libhardware",
+                "libhidlbase",
+                "libhidltransport",
+                "android.hardware.keymaster@3.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.gatekeeper@1.0-service",
+    stem: "android.hardware.gatekeeper@1.0-service",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/bin/hw/android.hardware.gatekeeper@1.0-service"],
+            shared_libs: [
+                "android.hardware.gatekeeper@1.0",
+                "libhardware",
+                "libhidlbase",
+                "libhidltransport",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    soc_specific: true,
+    prefer: true,
+}
