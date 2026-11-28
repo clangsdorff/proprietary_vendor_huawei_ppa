@@ -5,4 +5,4 @@ service modemchr_service /vendor/bin/modemchr -m 1
     group system
     disabled
     oneshot
-    writepid /dev/cpuset/system-background/tasks /dev/cpuctl/bg_non_interactive/tasks /dev/stune/system-background/tasks /dev/blkio/system-background/tasks
+    writepid /dev/cpuset/system-background/tasks /dev/stune/system-background/tasks

@@ -1,6 +1,5 @@
-service hinetmanager /system/vendor/bin/hinetmanager
+service hinetmanager /vendor/bin/hinetmanager
     class late_start
     user root
     group root system readproc
-    seclabel u:r:hinetmanager:s0
     onrestart setprop vendor.sys.hinetmanager_has_restarted 1
