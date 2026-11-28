@@ -1,0 +1,10 @@
+<DisplayEngineConfig>
+    <feature name="monitor">
+        <mode name="config">
+            <param name="enable">1</param>
+            <param name="CABCBacklight">1</param>
+            <param name="BLCBacklight">1</param>
+            <param name="HDR10WorkTime">1</param>
+        </mode>
+    </feature>
+</DisplayEngineConfig>

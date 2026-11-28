@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="gb2312"?>
+<AEConfig>
+    <FaceAE>
+    <minArea>4000</minArea>
+    <darkThreshold>70</darkThreshold>
+    <brightThreshold>170</brightThreshold>
+    <verydarkThreshold>35</verydarkThreshold>
+    <verybrightThreshold>200</verybrightThreshold>
+    <faceEVComp_MAX>1000</faceEVComp_MAX>
+    <faceEVComp_MIN>-1000</faceEVComp_MIN>
+    <overExpoThreshold>25</overExpoThreshold>
+    <underExpoThreshold>25</underExpoThreshold>
+    </FaceAE>
+
+    <HistAE>
+	<OVEREXPO_2UnStable_TH>6000</OVEREXPO_2UnStable_TH>    <!--over expo and under expo parameters-->
+	<OVEREXPO_2Stable_TH>5000</OVEREXPO_2Stable_TH>
+	<UNDEREXPO_2UnStable_TH>7000</UNDEREXPO_2UnStable_TH>
+	<UNDEREXPO_2Stable_TH>5500</UNDEREXPO_2Stable_TH>
+	<EXPO_ISO_TH>180</EXPO_ISO_TH>
+	<OVEREXPO_2UnStable_TH_Dark>6000</OVEREXPO_2UnStable_TH_Dark>
+	<OVEREXPO_2Stable_TH_Dark>5000</OVEREXPO_2Stable_TH_Dark>
+	<UNDEREXPO_2UnStable_TH_Dark>7000</UNDEREXPO_2UnStable_TH_Dark>
+	<UNDEREXPO_2Stable_TH_Dark>5500</UNDEREXPO_2Stable_TH_Dark>
+	<MULTIPLE>2</MULTIPLE>
+	<EMPTYBIN_2Stable>6</EMPTYBIN_2Stable>
+	<EMPTYBIN_2UnStable>10</EMPTYBIN_2UnStable>
+
+	<LvDefault2Night>30</LvDefault2Night>  <!--is night parameters-->
+	<LvNight2Default>10</LvNight2Default>
+
+	<LvDefault2IndoorMin>4</LvDefault2IndoorMin>    <!--is indoor-->
+	<LvDefault2IndoorMax>20</LvDefault2IndoorMax>
+	<LvIndoor2DefaultMin>1</LvIndoor2DefaultMin>
+	<LvIndoor2DefaultMax>28</LvIndoor2DefaultMax>
+
+	<mid2over_HLIGHTR>10</mid2over_HLIGHTR>      <!--is nightlight parameters-->
+	<over2mid_HLIGHTR>1</over2mid_HLIGHTR>
+	<mid2over_MLIGHTR>300</mid2over_MLIGHTR>
+
+	<nightLightEVComp>-600</nightLightEVComp>
+	<histEVCompMax>600</histEVCompMax>
+	<histEVCompMin>-600</histEVCompMin>
+
+	<chOverEVCompMin>-600</chOverEVCompMin>
+	<isHDRExpoMaxThre>16</isHDRExpoMaxThre>
+    </HistAE>
+
+    <ISPCCMCOMP>
+	<ccSingleCompPixel_MaxThreshold>220</ccSingleCompPixel_MaxThreshold>  <!-- set Single Color Saturation Over Comp Thresholds -->
+	<ccSingleCompPixel_MinThreshold>10</ccSingleCompPixel_MinThreshold>
+	<ccSingleForFaceCompPixel_MaxThreshold>200</ccSingleForFaceCompPixel_MaxThreshold>
+	<ccSingleForFaceCompPixel_MinThreshold>30</ccSingleForFaceCompPixel_MinThreshold>
+	<ccSingleCompThreshold>100</ccSingleCompThreshold>  <!-- value/1000 -->
+	<ccSingleCompForFaceRectsThreshold>100</ccSingleCompForFaceRectsThreshold>
+    </ISPCCMCOMP>
+
+	<!--The adjusted hdrValue is (AdjustValue*hdrValue)>>8 -->
+    <HdrCompAjust>
+    <hdrType0_underExposureAdjust>256</hdrType0_underExposureAdjust> 	<!-- Thre 1500 -->
+    <hdrType0_overExposureAdjust>256</hdrType0_overExposureAdjust> 		<!-- Thre -1700 -->
+    <hdrType1_underExposureAdjust>30</hdrType1_underExposureAdjust> 	<!-- Thre 2000 -->
+    <hdrType1_overExposureAdjust>300</hdrType1_overExposureAdjust> 		<!-- Thre -1700 -->
+    <hdrType2_underExposureAdjust>27</hdrType2_underExposureAdjust> 	<!-- Thre 2000 -->
+    <hdrType2_overExposureAdjust>436</hdrType2_overExposureAdjust> 		<!-- Thre -1000 -->
+    <hdrType3_underExposureAdjust>192</hdrType3_underExposureAdjust> 	<!-- Thre 2000 -->
+    <hdrType3_overExposureAdjust>256</hdrType3_overExposureAdjust> 		<!-- Thre -1700 -->
+    <hdrType5_underExposureAdjust>64</hdrType5_underExposureAdjust> 	<!-- Thre 2000 -->
+    <hdrType5_overExposureAdjust>256</hdrType5_overExposureAdjust> 		<!-- Thre -1330 -->
+    </HdrCompAjust>
+    <JHDRMaxExpoTimeForSensor>320</JHDRMaxExpoTimeForSensor>		<!--the max ExposueTime ability for sensor(ms)-->
+    <JHDRMaxExpoTimeForCapture>80</JHDRMaxExpoTimeForCapture>		<!--the max ExposueTime for normal capture(ms)-->
+
+    <YuvHdrWisdomEv>
+        <WisdomEvOn>1</WisdomEvOn>  <!--1:On, 0:Off :: for the param below-->
+
+<!--     enum SCENARIOS {
+        BACK_CAMERA_NO_FACE_WEAK_BACKLIT = 0,
+        BACK_CAMERA_NO_FACE_STRONG_BACKLIT = 1,
+        BACK_CAMERA_WITH_FACE_WEAK_BACKLIT = 2,
+        BACK_CAMERA_WITH_FACE_STRONG_BACKLIT = 3,
+        FRONT_CAMERA_NO_FACE_WEAK_BACKLIT = 4,
+        FRONT_CAMERA_NO_FACE_STRONG_BACKLIT = 5,
+        FRONT_CAMERA_WITH_FACE_WEAK_BACKLIT = 6,
+        FRONT_CAMERA_WITH_FACE_STRONG_BACKLIT = 7,
+    }; -->
+
+        <BacklightingISOThresh>70</BacklightingISOThresh>  <!-- ISO under THIS are considered outdoor or strong light-->
+        <GloomyLumaThreshold>130</GloomyLumaThreshold>  <!-- env luma under THIS are considered gloomy-->
+
+        <EVCoefficient0ShadowLighten>900</EVCoefficient0ShadowLighten>
+        <EVCoefficient0HighlightSuppress>900</EVCoefficient0HighlightSuppress>
+
+        <EVCoefficient1ShadowLighten>850</EVCoefficient1ShadowLighten>
+        <EVCoefficient1HighlightSuppress>1100</EVCoefficient1HighlightSuppress>
+
+        <EVCoefficient2ShadowLighten>1100</EVCoefficient2ShadowLighten>
+        <EVCoefficient2HighlightSuppress>1000</EVCoefficient2HighlightSuppress>
+
+        <EVCoefficient3ShadowLighten>1100</EVCoefficient3ShadowLighten>
+        <EVCoefficient3HighlightSuppress>1000</EVCoefficient3HighlightSuppress>
+
+        <EVCoefficient4ShadowLighten>1000</EVCoefficient4ShadowLighten>
+        <EVCoefficient4HighlightSuppress>1100</EVCoefficient4HighlightSuppress>
+
+        <EVCoefficient5ShadowLighten>1000</EVCoefficient5ShadowLighten>
+        <EVCoefficient5HighlightSuppress>1100</EVCoefficient5HighlightSuppress>
+
+        <EVCoefficient6ShadowLighten>100</EVCoefficient6ShadowLighten>  <!-- 长曝光帧的控制，face and week backlit -->
+        <EVCoefficient6HighlightSuppress>510</EVCoefficient6HighlightSuppress>  <!-- 短曝光帧的控制，the bigger the more compress-->
+
+        <EVCoefficient7ShadowLighten>700</EVCoefficient7ShadowLighten>
+        <EVCoefficient7HighlightSuppress>800</EVCoefficient7HighlightSuppress>
+
+        <MinExposureProtection>2500</MinExposureProtection>  <!-- 1/2500s as min exposure, avoid short exposure makes low SNR-->
+        <MaxHDREv>3100</MaxHDREv>  <!-- +- 3.1 EV, affects by EVCoefficientBaseShadow EVCoefficientBaseHighlight etc. -->
+        <ShadowsRefRatio>30</ShadowsRefRatio>  <!-- 0.3, ratio of shadow to reference(normaly 128), raise for higher -EV-->
+        <HighlightsRefRatio>30</HighlightsRefRatio>  <!-- 0.3, ratio of hightlights to reference(normaly 128) off white(255), raise for lower +EV-->
+        <SunsetHDRThresh_H>1500</SunsetHDRThresh_H>  <!-- +- 1.5 EV -->
+        <SunsetHDRThresh_L>-1500</SunsetHDRThresh_L>  <!-- +- 1.5 EV -->
+        <NightHDRThresh_H>800</NightHDRThresh_H>  <!-- +0.8 EV -->
+        <NightHDRThresh_L>-1300</NightHDRThresh_L>  <!-- -1.3 EV -->
+    </YuvHdrWisdomEv>
+</AEConfig>
+<!--fileLength 8203, If add parameters, please adjust the fileLength,2017/09/06-->

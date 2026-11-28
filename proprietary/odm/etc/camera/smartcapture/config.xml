@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG_PARA>
+        <SMARTCAPTURE_FRONT_ON value="1"/>
+        <SMARTCAPTURE_VERSION  value="1"/>
+        <SMARTCAPTURE_NO_REFOCUS  value="1"/>
+        <SMARTCAPTURE_ONE_PICTURE  value="1"/>
+        <!-- If either HDR or MultiDenoise is set to 1, Hwbeauty is disabled. -->
+        <SMARTCAPTURE_ENABLE_HDR  value="1"/>
+        <SMARTCAPTURE_ENABLE_MULTIDENOISE  value="1"/>
+        <!-- If set to 1, color manager is closed in front AI mode. -->
+        <SMARTCAPTURE_FRONT_COLORMANAGE_SWITCH  value="1" />
+</CONFIG_PARA>

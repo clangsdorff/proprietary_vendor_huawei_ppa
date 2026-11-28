@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="GB2312"?>
+<CONFIG_PARA>
+        <OPTICAL_ZOOM_LOSSLESS_VALUE value="1"/>
+        <OPTICAL_ZOOM_MAX_VALUE value="6"/>
+        <OPTICAL_ZOOM_MAX_FRAME_COUNT value="6"/>
+        <MIN_ZOOM_FOR_OZ value="205"/>
+        <MIN_ZOOM_FOR_OZ_RESOLUTION value="7"/>
+</CONFIG_PARA>
