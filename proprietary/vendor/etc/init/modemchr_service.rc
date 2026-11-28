@@ -1,6 +1,5 @@
 # Service for mdoemchr
 service modemchr_service /vendor/bin/modemchr -m 1
-    interface vendor.huawei.hardware.modemchr@1.0::IModemchrDevice default
     class late_start
     user root
     group system
