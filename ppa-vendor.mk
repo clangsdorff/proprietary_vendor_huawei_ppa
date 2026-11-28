@@ -1326,8 +1326,6 @@ PRODUCT_PACKAGES += \
     libpf_customize_hisi \
     libpf_oneimage_hisi \
     libpf_rotate_hisi \
-    libprotobuf-cpp-full-v29_ppa \
-    libprotobuf-cpp-lite-v29_ppa \
     libracoon2 \
     libril \
     librilutils \
