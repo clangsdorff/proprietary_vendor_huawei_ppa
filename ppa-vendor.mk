@@ -870,7 +870,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/bin/c30917f8-d869-4379-8f46-4ac62be198dd.sec:$(TARGET_COPY_OUT_VENDOR)/bin/c30917f8-d869-4379-8f46-4ac62be198dd.sec \
     vendor/huawei/ppa/proprietary/vendor/bin/e8014913-e501-4d44-a9d6-058ec3b93b90.sec:$(TARGET_COPY_OUT_VENDOR)/bin/e8014913-e501-4d44-a9d6-058ec3b93b90.sec \
     vendor/huawei/ppa/proprietary/vendor/bin/fd1bbfb2-9a62-4b27-8fdb-a503529076af.sec:$(TARGET_COPY_OUT_VENDOR)/bin/fd1bbfb2-9a62-4b27-8fdb-a503529076af.sec \
-    vendor/huawei/ppa/proprietary/vendor/bin/start_connectivity_hi1102a:$(TARGET_COPY_OUT_VENDOR)/bin/start_connectivity_hi1102a \
     vendor/huawei/ppa/proprietary/vendor/etc/camera/bshutter/default/algo.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/bshutter/default/algo.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/camera/bshutter/default/info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/bshutter/default/info.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/camera/calibrate/CameraCali.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/calibrate/CameraCali.xml \
@@ -1037,6 +1036,7 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/hiai/default/ai_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hiai/default/ai_config.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/hiai/default/ai_framework.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hiai/default/ai_framework.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/hiai/default/ai_server.properties:$(TARGET_COPY_OUT_VENDOR)/etc/hiai/default/ai_server.properties \
+    vendor/huawei/ppa/proprietary/vendor/etc/DroidSansFallbackTui.ttf:$(TARGET_COPY_OUT_VENDOR)/etc/DroidSansFallbackTui.ttf \
     vendor/huawei/ppa/proprietary/vendor/etc/hisecd/scd.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hisecd/scd.conf \
     vendor/huawei/ppa/proprietary/vendor/etc/hisecd/stp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hisecd/stp.conf \
     vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/default.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/default.conf \
@@ -1666,6 +1666,7 @@ PRODUCT_PACKAGES += \
     ppa_odm_etc_nolint_318 \
     ppa_odm_etc_nolint_319 \
     ppa_vendor_etc_nolint_320 \
+    ppa_vendor_etc_nolint_321 \
     libbase-v29 \
     android.hardware.audio.common@5.0-util-v29 \
     mediacomm.kirin710 \
@@ -1789,6 +1790,7 @@ PRODUCT_PACKAGES += \
     oeminfo_nvm_server \
     rild \
     secure_storage \
+    start_connectivity_hi1102a \
     teecd \
     tpd \
     vendor.huawei.hardware.audio@5.0-service \

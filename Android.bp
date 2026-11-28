@@ -13871,6 +13871,14 @@ prebuilt_etc {
     ],
 }
 
+prebuilt_etc {
+    name: "ppa_vendor_etc_nolint_321",
+    owner: "huawei",
+    vendor: true,
+    src: "proprietary/vendor/etc/native_packages.xml",
+    filename: "native_packages.xml",
+}
+
 cc_prebuilt_binary {
     name: "android.hardware.keymaster@3.0-service",
     stem: "android.hardware.keymaster@3.0-service",
@@ -13931,4 +13939,10 @@ cc_prebuilt_binary {
     relative_install_path: "hw",
     soc_specific: true,
     prefer: true,
+}
+
+sh_binary {
+    name: "start_connectivity_hi1102a",
+    src: "proprietary/vendor/bin/start_connectivity_hi1102a",
+    soc_specific: true,
 }
