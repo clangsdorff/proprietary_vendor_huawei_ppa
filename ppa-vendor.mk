@@ -234,185 +234,77 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/opticalzoom/c645xbam0c0/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/opticalzoom/c645xbam0c0/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/opticalzoom/c645xbam0c0/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/opticalzoom/c645xbam0c0/yuv_dnr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/opticalzoom/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/opticalzoom/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m01e/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m01e/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m01e/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m01e/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m01e/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m01e/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m01e/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m01e/yuv_dnr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m020/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m020/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m020/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m020/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m020/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m020/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m020/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m020/yuv_dnr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m03d/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m03d/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m03d/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m03d/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m03d/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m03d/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m03d/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m03d/yuv_dnr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m06c/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m06c/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m06c/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m06c/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m06c/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m06c/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c483m06c/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c483m06c/yuv_dnr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645uaim090/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645uaim090/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645uaim090/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645uaim090/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645uaim090/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645uaim090/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645uaim090/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645uaim090/yuv_dnr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645wmrm010/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645wmrm010/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645wmrm010/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645wmrm010/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645wmrm010/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645wmrm010/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645wmrm010/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645wmrm010/yuv_dnr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645wmrm0a0/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645wmrm0a0/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645wmrm0a0/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645wmrm0a0/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645wmrm0a0/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645wmrm0a0/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645wmrm0a0/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645wmrm0a0/yuv_dnr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645xbam0c0/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645xbam0c0/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645xbam0c0/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645xbam0c0/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645xbam0c0/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645xbam0c0/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/c645xbam0c0/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/c645xbam0c0/yuv_dnr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/default/raw_dpf.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/default/raw_dpf.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/default/sharpen_arsr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/default/sharpen_arsr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/default/switches.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/default/switches.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/default/yuv_dnr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/default/yuv_dnr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/configeffect/quadra/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/configeffect/quadra/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m030/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m030/dhdr_ivp.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m030/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m030/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m030/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m030/mddavinci/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m030/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m030/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m030/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m030/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m050/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m050/dhdr_ivp.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m050/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m050/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m050/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m050/mddavinci/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m050/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m050/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m050/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m050/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m060/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m060/dhdr_ivp.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m060/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m060/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m060/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m060/mddavinci/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m060/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m060/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m060/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m060/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m120/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m120/dhdr_ivp.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m120/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m120/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m120/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m120/mddavinci/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m120/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m120/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c441m120/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c441m120/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/bshutter/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/bshutter/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/dhdr_ivp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/hdr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/hdr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/ivp_hdr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/ivp_hdr2.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/mddavinci/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/quadra/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/quadra/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m01e/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m01e/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/bshutter/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/bshutter/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/dhdr_ivp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/hdr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/hdr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/ivp_hdr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/ivp_hdr2.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/mddavinci/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/quadra/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/quadra/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m020/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m020/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/bshutter/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/bshutter/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/dhdr_ivp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/hdr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/hdr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/ivp_hdr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/ivp_hdr2.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/mddavinci/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/quadra/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/quadra/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m03d/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m03d/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/bshutter/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/bshutter/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/dhdr_ivp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/hdr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/hdr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/ivp_hdr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/ivp_hdr2.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/mddavinci/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/quadra/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/quadra/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c483m06c/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c483m06c/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m010/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m010/dhdr_ivp.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m010/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m010/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m010/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m010/mddavinci/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m010/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m010/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m010/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m010/smartcapture/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m020/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m020/dhdr_ivp.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m020/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m020/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m020/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m020/mddavinci/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m020/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m020/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m020/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m020/smartcapture/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m060/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m060/dhdr_ivp.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m060/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m060/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m060/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m060/mddavinci/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m060/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m060/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m060/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m060/smartcapture/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m090/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m090/dhdr_ivp.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m090/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m090/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m090/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m090/mddavinci/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m090/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m090/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c628m090/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c628m090/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/bshutter/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/bshutter/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/dhdr_ivp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/hdr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/hdr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/ivp_hdr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/ivp_hdr2.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/mddavinci/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/quadra/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/quadra/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645uaim090/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645uaim090/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/bshutter/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/bshutter/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/dhdr_ivp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/hdr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/hdr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/ivp_hdr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/ivp_hdr2.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/mddavinci/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/quadra/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/quadra/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm010/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm010/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/bshutter/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/bshutter/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/dhdr_ivp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/hdr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/hdr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/ivp_hdr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/ivp_hdr2.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/mddavinci/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/quadra/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/quadra/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645wmrm0a0/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645wmrm0a0/smartcapture/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/bshutter/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/bshutter/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/dhdr_ivp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/dhdr_ivp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/hdr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/hdr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/ivp_hdr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/ivp_hdr2.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/mddavinci/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/mddavinci/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/nicefood/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/nicefood/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/quadra/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/quadra/imgproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/c645xbam0c0/smartcapture/imgproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/c645xbam0c0/smartcapture/imgproc.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/davinci/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/davinci/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/dcamera/PPA/PPA-Standard/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/dcamera/PPA/PPA-Standard/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/dcamera/PPA/PPA-Standard/dual_lave_platformconfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/dcamera/PPA/PPA-Standard/dual_lave_platformconfig.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/dcamera/PPA/PPA-Standard/weightTable.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/dcamera/PPA/PPA-Standard/weightTable.dat \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/dcamera/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/dcamera/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/dcamera/dual_lave_platformconfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/dcamera/dual_lave_platformconfig.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/dcamera/weightTable.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/dcamera/weightTable.dat \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/digitalzoom/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/digitalzoom/config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/distortion/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/distortion/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/distortion/distort_cameraIndexConfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/distortion/distort_cameraIndexConfig.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/distortion/distort_platformconfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/distortion/distort_platformconfig.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/distortion/otp_0.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/distortion/otp_0.bin \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/facedetection/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/facedetection/config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/facepp/facepp.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/facepp/facepp.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/frontbokeh/0T.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/frontbokeh/0T.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/frontbokeh/1T.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/frontbokeh/1T.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/frontbokeh/2T.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/frontbokeh/2T.dat \
@@ -426,221 +318,20 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/frontbokeh/blfkernelI_001.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/frontbokeh/blfkernelI_001.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/frontbokeh/blfkernelI_005.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/frontbokeh/blfkernelI_005.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/frontbokeh/blfkernelI_010.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/frontbokeh/blfkernelI_010.dat \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/frontbokeh/fcve.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/frontbokeh/fcve.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/frontbokeh/frontBokeh_lensBlur.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/frontbokeh/frontBokeh_lensBlur.bin \
     vendor/huawei/ppa/proprietary/odm/etc/camera/gesture/model.mnn:$(TARGET_COPY_OUT_ODM)/etc/camera/gesture/model.mnn \
     vendor/huawei/ppa/proprietary/odm/etc/camera/hdccalib/defaultOtp.rear:$(TARGET_COPY_OUT_ODM)/etc/camera/hdccalib/defaultOtp.rear \
     vendor/huawei/ppa/proprietary/odm/etc/camera/hdccalib/defaultOtp_2.rear:$(TARGET_COPY_OUT_ODM)/etc/camera/hdccalib/defaultOtp_2.rear \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hisppreproc.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hisppreproc.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m030/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m030/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m030/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m030/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m030/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m030/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m030/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m030/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m030/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m030/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m030/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m030/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m030/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m030/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m030/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m030/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m050/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m050/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m050/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m050/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m050/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m050/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m050/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m050/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m050/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m050/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m050/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m050/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m050/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m050/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m050/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m050/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m060/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m060/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m060/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m060/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m060/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m060/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m060/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m060/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m060/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m060/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m060/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m060/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m060/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m060/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m060/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m060/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m120/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m120/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m120/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m120/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m120/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m120/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m120/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m120/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m120/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m120/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m120/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m120/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m120/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m120/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c441m120/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c441m120/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m01e/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m01e/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m01e/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m01e/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m01e/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m01e/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m01e/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m01e/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m01e/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m01e/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m01e/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m01e/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m01e/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m01e/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m01e/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m01e/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m020/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m020/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m020/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m020/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m020/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m020/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m020/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m020/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m020/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m020/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m020/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m020/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m020/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m020/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m020/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m020/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m03d/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m03d/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m03d/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m03d/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m03d/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m03d/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m03d/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m03d/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m03d/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m03d/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m03d/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m03d/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m03d/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m03d/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m03d/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m03d/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m06c/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m06c/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m06c/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m06c/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m06c/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m06c/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m06c/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m06c/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m06c/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m06c/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m06c/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m06c/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m06c/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m06c/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c483m06c/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c483m06c/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m010/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m010/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m010/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m010/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m010/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m010/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m010/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m010/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m010/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m010/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m010/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m010/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m010/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m010/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m010/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m010/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m020/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m020/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m020/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m020/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m020/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m020/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m020/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m020/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m020/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m020/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m020/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m020/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m020/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m020/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m020/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m020/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m060/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m060/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m060/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m060/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m060/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m060/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m060/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m060/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m060/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m060/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m060/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m060/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m060/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m060/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m060/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m060/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m090/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m090/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m090/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m090/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m090/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m090/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m090/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m090/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m090/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m090/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m090/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m090/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m090/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m090/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c628m090/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c628m090/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645uaim090/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645uaim090/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645uaim090/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645uaim090/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645uaim090/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645uaim090/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645uaim090/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645uaim090/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645uaim090/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645uaim090/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645uaim090/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645uaim090/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645uaim090/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645uaim090/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645uaim090/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645uaim090/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm010/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm010/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm010/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm010/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm010/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm010/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm010/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm010/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm010/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm010/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm010/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm010/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm010/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm010/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm010/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm010/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm0a0/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm0a0/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm0a0/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm0a0/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm0a0/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm0a0/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm0a0/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645wmrm0a0/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/bm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645xbam0c0/bm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645xbam0c0/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/lm/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645xbam0c0/lm/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/ntdny/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645xbam0c0/ntdny/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/oz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645xbam0c0/oz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/rh/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645xbam0c0/rh/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/zdfz/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645xbam0c0/zdfz/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/zg/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/c645xbam0c0/zg/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/default/foreign/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/default/foreign/hwbeauty_params.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/default/hwbeauty_params.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/default/hwbeauty_params.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/hwbeauty/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/hwbeauty/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwldc/c441m030/hwldc_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwldc/c441m030/hwldc_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwldc/c441m050/hwldc_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwldc/c441m050/hwldc_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwldc/c441m060/hwldc_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwldc/c441m060/hwldc_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/hwldc/c441m120/hwldc_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/hwldc/c441m120/hwldc_config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/hwldc/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/hwldc/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/ippalgoconfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/ippalgoconfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/ispenhnc/ispenhncalgoconfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/ispenhnc/ispenhncalgoconfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/mempoolcfg.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/mempoolcfg.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/mmi7cm/C645/mmi7cmConfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/mmi7cm/C645/mmi7cmConfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/mmi7cm/c483m01e/mmi7cmConfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/mmi7cm/c483m01e/mmi7cmConfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/mmi7cm/c483m020/mmi7cmConfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/mmi7cm/c483m020/mmi7cmConfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/mmi7cm/c483m03d/mmi7cmConfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/mmi7cm/c483m03d/mmi7cmConfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/mmi7cm/c483m06c/mmi7cmConfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/mmi7cm/c483m06c/mmi7cmConfig.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/mmi7cm/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/mmi7cm/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/moderecomm/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/moderecomm/config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/monitor_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/monitor_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/motiondetection/mdconfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/motiondetection/mdconfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c441m030/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c441m030/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c441m030/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c441m030/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c441m050/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c441m050/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c441m050/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c441m050/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c441m060/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c441m060/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c441m060/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c441m060/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c441m120/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c441m120/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c441m120/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c441m120/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c483m01e/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c483m01e/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c483m01e/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c483m01e/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c483m020/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c483m020/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c483m020/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c483m020/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c483m03d/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c483m03d/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c483m03d/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c483m03d/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c483m06c/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c483m06c/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c483m06c/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c483m06c/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c628m010/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c628m010/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c628m010/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c628m010/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c628m020/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c628m020/multi_frames_optimize_config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c628m020/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c628m020/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c628m060/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c628m060/multi_frames_optimize_config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c628m060/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c628m060/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c628m090/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c628m090/multi_frames_optimize_config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c628m090/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c628m090/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c645uaim090/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c645uaim090/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c645uaim090/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c645uaim090/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c645wmrm010/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c645wmrm010/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c645wmrm010/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c645wmrm010/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c645wmrm0a0/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c645wmrm0a0/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c645wmrm0a0/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c645wmrm0a0/multiframe.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c645xbam0c0/multi_frames_optimize_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c645xbam0c0/multi_frames_optimize_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/c645xbam0c0/multiframe.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/c645xbam0c0/multiframe.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/multidenoise/multidenoise.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/multidenoise/multidenoise.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c441m030/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c441m030/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c441m050/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c441m050/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c441m060/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c441m060/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c441m120/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c441m120/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c483m01e/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c483m01e/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c483m020/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c483m020/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c483m03d/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c483m03d/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c483m06c/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c483m06c/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c628m010/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c628m010/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c628m020/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c628m020/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c628m060/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c628m060/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c628m090/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c628m090/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c645uaim090/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c645uaim090/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c645wmrm010/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c645wmrm010/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c645wmrm0a0/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c645wmrm0a0/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/c645xbam0c0/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/c645xbam0c0/nighthawk.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/default/nighthawk.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/default/nighthawk.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/nighthawk/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/nighthawk/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/offlinealgocfg.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/offlinealgocfg.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/dcsr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/dcsr2.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/dcsr_kernel2:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/dcsr_kernel2 \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie_cb.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/hwnie_cb.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie_co.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/hwnie_co.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie_mo.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/hwnie_mo.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie_star.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/hwnie_star.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/hwoz.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/hwoz.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/hwoz_kernel.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/hwoz_kernel.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/oz_ref_match_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/oz_ref_match_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/oz_ref_match_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/oz_ref_match_2.dat \
@@ -651,12 +342,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m01e/sr_lanczos_lut_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m01e/sr_lanczos_lut_2.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/dcsr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/dcsr2.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/dcsr_kernel2:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/dcsr_kernel2 \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie_cb.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/hwnie_cb.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie_co.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/hwnie_co.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie_mo.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/hwnie_mo.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie_star.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/hwnie_star.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/hwoz.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/hwoz.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/hwoz_kernel.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/hwoz_kernel.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/oz_ref_match_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/oz_ref_match_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/oz_ref_match_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/oz_ref_match_2.dat \
@@ -667,12 +352,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m020/sr_lanczos_lut_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m020/sr_lanczos_lut_2.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/dcsr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/dcsr2.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/dcsr_kernel2:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/dcsr_kernel2 \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie_cb.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/hwnie_cb.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie_co.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/hwnie_co.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie_mo.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/hwnie_mo.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie_star.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/hwnie_star.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/hwoz.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/hwoz.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/hwoz_kernel.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/hwoz_kernel.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/oz_ref_match_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/oz_ref_match_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/oz_ref_match_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/oz_ref_match_2.dat \
@@ -683,12 +362,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m03d/sr_lanczos_lut_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m03d/sr_lanczos_lut_2.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/dcsr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/dcsr2.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/dcsr_kernel2:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/dcsr_kernel2 \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie_cb.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/hwnie_cb.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie_co.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/hwnie_co.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie_mo.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/hwnie_mo.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie_star.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/hwnie_star.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/hwoz.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/hwoz.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/hwoz_kernel.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/hwoz_kernel.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/oz_ref_match_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/oz_ref_match_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/oz_ref_match_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/oz_ref_match_2.dat \
@@ -699,12 +372,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c483m06c/sr_lanczos_lut_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c483m06c/sr_lanczos_lut_2.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/dcsr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/dcsr2.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/dcsr_kernel2:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/dcsr_kernel2 \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie_cb.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/hwnie_cb.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie_co.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/hwnie_co.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie_mo.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/hwnie_mo.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie_star.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/hwnie_star.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwoz.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/hwoz.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwoz_kernel.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/hwoz_kernel.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/oz_ref_match_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/oz_ref_match_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/oz_ref_match_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/oz_ref_match_2.dat \
@@ -715,12 +382,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645uaim090/sr_lanczos_lut_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645uaim090/sr_lanczos_lut_2.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/dcsr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/dcsr2.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/dcsr_kernel2:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/dcsr_kernel2 \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie_cb.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/hwnie_cb.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie_co.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/hwnie_co.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie_mo.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/hwnie_mo.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie_star.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/hwnie_star.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwoz.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/hwoz.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwoz_kernel.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/hwoz_kernel.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/oz_ref_match_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/oz_ref_match_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/oz_ref_match_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/oz_ref_match_2.dat \
@@ -731,12 +392,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm010/sr_lanczos_lut_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm010/sr_lanczos_lut_2.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/dcsr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/dcsr2.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/dcsr_kernel2:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/dcsr_kernel2 \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie_cb.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/hwnie_cb.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie_co.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/hwnie_co.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie_mo.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/hwnie_mo.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie_star.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/hwnie_star.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwoz.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/hwoz.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwoz_kernel.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/hwoz_kernel.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/oz_ref_match_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/oz_ref_match_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/oz_ref_match_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/oz_ref_match_2.dat \
@@ -747,12 +402,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/sr_lanczos_lut_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645wmrm0a0/sr_lanczos_lut_2.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/dcsr2.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/dcsr2.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/dcsr_kernel2:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/dcsr_kernel2 \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/hwnie.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie_cb.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/hwnie_cb.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie_co.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/hwnie_co.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie_mo.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/hwnie_mo.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie_star.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/hwnie_star.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwoz.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/hwoz.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwoz_kernel.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/hwoz_kernel.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/oz_ref_match_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/oz_ref_match_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/oz_ref_match_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/oz_ref_match_2.dat \
@@ -761,26 +410,9 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/sr_lanczos_lut_0.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/sr_lanczos_lut_0.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/sr_lanczos_lut_1.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/sr_lanczos_lut_1.dat \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/sr_lanczos_lut_2.dat:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/c645xbam0c0/sr_lanczos_lut_2.dat \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/opticalzoom/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/opticalzoom/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/optimize_hdr_multidenoise_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/optimize_hdr_multidenoise_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/portrait/VideoBokehShape.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/portrait/VideoBokehShape.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/portrait/portraitGallaryAdjustable.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/portrait/portraitGallaryAdjustable.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/portrait/portraitModeConfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/portrait/portraitModeConfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/powermonitor/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/powermonitor/config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/c483m01e/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/c483m01e/performance_pp_sr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/c483m020/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/c483m020/performance_pp_sr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/c483m03d/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/c483m03d/performance_pp_sr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/c483m06c/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/c483m06c/performance_pp_sr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/c645uaim090/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/c645uaim090/performance_pp_sr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/c645wmrm010/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/c645wmrm010/performance_pp_sr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/c645wmrm0a0/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/c645wmrm0a0/performance_pp_sr.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/c645xbam0c0/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/c645xbam0c0/performance_pp_sr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/performance_pp_sr.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/performance_pp_sr.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/pp_sr/sr_pp_mem_config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/pp_sr/sr_pp_mem_config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/ppconfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/ppconfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/ppconfig_ram3g.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/ppconfig_ram3g.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/quadra/c483m01e/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/quadra/c483m01e/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/quadra/c483m020/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/quadra/c483m020/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/quadra/c483m03d/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/quadra/c483m03d/config.xml \
@@ -789,34 +421,8 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/quadra/c645wmrm010/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/quadra/c645wmrm010/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/quadra/c645wmrm0a0/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/quadra/c645wmrm0a0/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/quadra/c645xbam0c0/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/quadra/c645xbam0c0/config.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/quadra/default/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/quadra/default/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/quadra/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/quadra/device.config \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/scenedetection/sdconfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/scenedetection/sdconfig.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/scenerecognition/SceneRecognitionConfig.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/scenerecognition/SceneRecognitionConfig.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c441m030/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c441m030/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c441m050/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c441m050/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c441m060/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c441m060/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c441m120/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c441m120/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c483m01e/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c483m01e/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c483m01e/wide/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c483m01e/wide/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c483m020/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c483m020/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c483m020/wide/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c483m020/wide/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c483m03d/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c483m03d/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c483m03d/wide/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c483m03d/wide/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c483m06c/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c483m06c/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c483m06c/wide/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c483m06c/wide/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c628m010/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c628m010/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c628m020/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c628m020/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c628m060/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c628m060/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c628m090/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c628m090/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c645uaim090/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c645uaim090/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c645uaim090/wide/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c645uaim090/wide/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c645wmrm010/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c645wmrm010/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c645wmrm010/wide/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c645wmrm010/wide/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c645wmrm0a0/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c645wmrm0a0/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c645wmrm0a0/wide/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c645wmrm0a0/wide/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c645xbam0c0/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c645xbam0c0/SmartAE.xml \
-    vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/c645xbam0c0/wide/SmartAE.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/c645xbam0c0/wide/SmartAE.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/smartae/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/smartae/device.config \
     vendor/huawei/ppa/proprietary/odm/etc/camera/smartcapture/config.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/smartcapture/config.xml \
     vendor/huawei/ppa/proprietary/odm/etc/camera/tornado/c441m030/TornadoI.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/tornado/c441m030/TornadoI.ini \
@@ -837,7 +443,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/etc/camera/tornado/c645xbam0c0/TornadoI.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/tornado/c645xbam0c0/TornadoI.ini \
     vendor/huawei/ppa/proprietary/odm/etc/camera/tornado/device.config:$(TARGET_COPY_OUT_ODM)/etc/camera/tornado/device.config \
     vendor/huawei/ppa/proprietary/odm/etc/display/README.md:$(TARGET_COPY_OUT_ODM)/etc/display/README.md \
-    vendor/huawei/ppa/proprietary/odm/etc/display/effect/algorithm/hdr_engine_JSN.xml:$(TARGET_COPY_OUT_ODM)/etc/display/effect/algorithm/hdr_engine_JSN.xml \
     vendor/huawei/ppa/proprietary/odm/etc/display/effect/displayengine/engine_acm.xml:$(TARGET_COPY_OUT_ODM)/etc/display/effect/displayengine/engine_acm.xml \
     vendor/huawei/ppa/proprietary/odm/etc/display/effect/displayengine/engine_arsr2p.xml:$(TARGET_COPY_OUT_ODM)/etc/display/effect/displayengine/engine_arsr2p.xml \
     vendor/huawei/ppa/proprietary/odm/etc/display/effect/displayengine/engine_gamma.xml:$(TARGET_COPY_OUT_ODM)/etc/display/effect/displayengine/engine_gamma.xml \
@@ -1217,10 +822,8 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L02/ncfg/version.txt:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L02/ncfg/version.txt \
     vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L03/camera/watermark/dm.argb:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L03/camera/watermark/dm.argb \
     vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L03/camera/watermark/dm.png:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L03/camera/watermark/dm.png \
-    vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L03/camera/watermark/param.xml:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L03/camera/watermark/param.xml \
     vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L22/camera/watermark/dm.argb:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L22/camera/watermark/dm.argb \
     vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L22/camera/watermark/dm.png:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L22/camera/watermark/dm.png \
-    vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L22/camera/watermark/param.xml:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L22/camera/watermark/param.xml \
     vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L22/ncfg/CLARO_CL.bin:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L22/ncfg/CLARO_CL.bin \
     vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L22/ncfg/CMCC_CN.bin:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L22/ncfg/CMCC_CN.bin \
     vendor/huawei/ppa/proprietary/odm/hw_odm/PPAH-L22/ncfg/CONFIG.bin:$(TARGET_COPY_OUT_ODM)/hw_odm/PPAH-L22/ncfg/CONFIG.bin \
@@ -1445,11 +1048,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/vals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/vals.conf \
     vendor/huawei/ppa/proprietary/vendor/etc/init/activity_recognition_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/activity_recognition_service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/android.hardware.drm@1.2-service-lazy.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.2-service-lazy.widevine.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/android.hardware.graphics.allocator@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator@2.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/android.hardware.graphics.composer@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@2.2-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/android.hardware.keymaster@3.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@3.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/android.hardware.media.omx@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.omx@1.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/aptouch_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aptouch_daemon.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/hinetmanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hinetmanager.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/hisecd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hisecd.rc \
@@ -1476,7 +1074,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/mipi_sample.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/mipi_sample.cfg \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/modemtool_ca.crt:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/modemtool_ca.crt \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/modemtool_client.pem:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/modemtool_client.pem \
-    vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/observe_config_encryt.xml:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/observe_config_encryt.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/ssi_sample.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/ssi_sample.cfg \
     vendor/huawei/ppa/proprietary/vendor/etc/perfgenius_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perfgenius_config.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/perfgenius_event_policy.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perfgenius_event_policy.xml \
@@ -1626,7 +1223,6 @@ PRODUCT_PACKAGES += \
     libCLCropAndScale \
     libGLES_mali \
     libMegviiFacepp \
-    libMegviiUnlock_ppa \
     libOMX.hisi.media.common \
     libOMX.hisi.vdec.core \
     libOMX.hisi.video.decoder \
@@ -1674,7 +1270,6 @@ PRODUCT_PACKAGES += \
     libaita_hand_selfie \
     libarcsoft_beautyshot \
     libarcsoft_nighthawk \
-    libavservices_minijail_vendor_ppa \
     libbalong-ril \
     libbalong-ril-1 \
     libbalong-ril-2 \
@@ -1714,9 +1309,7 @@ PRODUCT_PACKAGES += \
     libhwlog \
     libhwwifi-hal \
     libimonitor \
-    libkeymaster3device_ppa \
     libmediacomm@2.0-client \
-    libmegface_odm \
     libmegface_facepp \
     libmmcamera_ovpdaf_type3_2017c \
     libmmpa \
@@ -1754,6 +1347,329 @@ PRODUCT_PACKAGES += \
     libwifi_bcm \
     libwifi_ext.default \
     libxcollie \
+    ppa_odm_etc_nolint_0 \
+    ppa_odm_etc_nolint_1 \
+    ppa_odm_etc_nolint_2 \
+    ppa_odm_etc_nolint_3 \
+    ppa_odm_etc_nolint_4 \
+    ppa_odm_etc_nolint_5 \
+    ppa_odm_etc_nolint_6 \
+    ppa_odm_etc_nolint_7 \
+    ppa_odm_etc_nolint_8 \
+    ppa_odm_etc_nolint_9 \
+    ppa_odm_etc_nolint_10 \
+    ppa_odm_etc_nolint_11 \
+    ppa_odm_etc_nolint_12 \
+    ppa_odm_etc_nolint_13 \
+    ppa_odm_etc_nolint_14 \
+    ppa_odm_etc_nolint_15 \
+    ppa_odm_etc_nolint_16 \
+    ppa_odm_etc_nolint_17 \
+    ppa_odm_etc_nolint_18 \
+    ppa_odm_etc_nolint_19 \
+    ppa_odm_etc_nolint_20 \
+    ppa_odm_etc_nolint_21 \
+    ppa_odm_etc_nolint_22 \
+    ppa_odm_etc_nolint_23 \
+    ppa_odm_etc_nolint_24 \
+    ppa_odm_etc_nolint_25 \
+    ppa_odm_etc_nolint_26 \
+    ppa_odm_etc_nolint_27 \
+    ppa_odm_etc_nolint_28 \
+    ppa_odm_etc_nolint_29 \
+    ppa_odm_etc_nolint_30 \
+    ppa_odm_etc_nolint_31 \
+    ppa_odm_etc_nolint_32 \
+    ppa_odm_etc_nolint_33 \
+    ppa_odm_etc_nolint_34 \
+    ppa_odm_etc_nolint_35 \
+    ppa_odm_etc_nolint_36 \
+    ppa_odm_etc_nolint_37 \
+    ppa_odm_etc_nolint_38 \
+    ppa_odm_etc_nolint_39 \
+    ppa_odm_etc_nolint_40 \
+    ppa_odm_etc_nolint_41 \
+    ppa_odm_etc_nolint_42 \
+    ppa_odm_etc_nolint_43 \
+    ppa_odm_etc_nolint_44 \
+    ppa_odm_etc_nolint_45 \
+    ppa_odm_etc_nolint_46 \
+    ppa_odm_etc_nolint_47 \
+    ppa_odm_etc_nolint_48 \
+    ppa_odm_etc_nolint_49 \
+    ppa_odm_etc_nolint_50 \
+    ppa_odm_etc_nolint_51 \
+    ppa_odm_etc_nolint_52 \
+    ppa_odm_etc_nolint_53 \
+    ppa_odm_etc_nolint_54 \
+    ppa_odm_etc_nolint_55 \
+    ppa_odm_etc_nolint_56 \
+    ppa_odm_etc_nolint_57 \
+    ppa_odm_etc_nolint_58 \
+    ppa_odm_etc_nolint_59 \
+    ppa_odm_etc_nolint_60 \
+    ppa_odm_etc_nolint_61 \
+    ppa_odm_etc_nolint_62 \
+    ppa_odm_etc_nolint_63 \
+    ppa_odm_etc_nolint_64 \
+    ppa_odm_etc_nolint_65 \
+    ppa_odm_etc_nolint_66 \
+    ppa_odm_etc_nolint_67 \
+    ppa_odm_etc_nolint_68 \
+    ppa_odm_etc_nolint_69 \
+    ppa_odm_etc_nolint_70 \
+    ppa_odm_etc_nolint_71 \
+    ppa_odm_etc_nolint_72 \
+    ppa_odm_etc_nolint_73 \
+    ppa_odm_etc_nolint_74 \
+    ppa_odm_etc_nolint_75 \
+    ppa_odm_etc_nolint_76 \
+    ppa_odm_etc_nolint_77 \
+    ppa_odm_etc_nolint_78 \
+    ppa_odm_etc_nolint_79 \
+    ppa_odm_etc_nolint_80 \
+    ppa_odm_etc_nolint_81 \
+    ppa_odm_etc_nolint_82 \
+    ppa_odm_etc_nolint_83 \
+    ppa_odm_etc_nolint_84 \
+    ppa_odm_etc_nolint_85 \
+    ppa_odm_etc_nolint_86 \
+    ppa_odm_etc_nolint_87 \
+    ppa_odm_etc_nolint_88 \
+    ppa_odm_etc_nolint_89 \
+    ppa_odm_etc_nolint_90 \
+    ppa_odm_etc_nolint_91 \
+    ppa_odm_etc_nolint_92 \
+    ppa_odm_etc_nolint_93 \
+    ppa_odm_etc_nolint_94 \
+    ppa_odm_etc_nolint_95 \
+    ppa_odm_etc_nolint_96 \
+    ppa_odm_etc_nolint_97 \
+    ppa_odm_etc_nolint_98 \
+    ppa_odm_etc_nolint_99 \
+    ppa_odm_etc_nolint_100 \
+    ppa_odm_etc_nolint_101 \
+    ppa_odm_etc_nolint_102 \
+    ppa_odm_etc_nolint_103 \
+    ppa_odm_etc_nolint_104 \
+    ppa_odm_etc_nolint_105 \
+    ppa_odm_etc_nolint_106 \
+    ppa_odm_etc_nolint_107 \
+    ppa_odm_etc_nolint_108 \
+    ppa_odm_etc_nolint_109 \
+    ppa_odm_etc_nolint_110 \
+    ppa_odm_etc_nolint_111 \
+    ppa_odm_etc_nolint_112 \
+    ppa_odm_etc_nolint_113 \
+    ppa_odm_etc_nolint_114 \
+    ppa_odm_etc_nolint_115 \
+    ppa_odm_etc_nolint_116 \
+    ppa_odm_etc_nolint_117 \
+    ppa_odm_etc_nolint_118 \
+    ppa_odm_etc_nolint_119 \
+    ppa_odm_etc_nolint_120 \
+    ppa_odm_etc_nolint_121 \
+    ppa_odm_etc_nolint_122 \
+    ppa_odm_etc_nolint_123 \
+    ppa_odm_etc_nolint_124 \
+    ppa_odm_etc_nolint_125 \
+    ppa_odm_etc_nolint_126 \
+    ppa_odm_etc_nolint_127 \
+    ppa_odm_etc_nolint_128 \
+    ppa_odm_etc_nolint_129 \
+    ppa_odm_etc_nolint_130 \
+    ppa_odm_etc_nolint_131 \
+    ppa_odm_etc_nolint_132 \
+    ppa_odm_etc_nolint_133 \
+    ppa_odm_etc_nolint_134 \
+    ppa_odm_etc_nolint_135 \
+    ppa_odm_etc_nolint_136 \
+    ppa_odm_etc_nolint_137 \
+    ppa_odm_etc_nolint_138 \
+    ppa_odm_etc_nolint_139 \
+    ppa_odm_etc_nolint_140 \
+    ppa_odm_etc_nolint_141 \
+    ppa_odm_etc_nolint_142 \
+    ppa_odm_etc_nolint_143 \
+    ppa_odm_etc_nolint_144 \
+    ppa_odm_etc_nolint_145 \
+    ppa_odm_etc_nolint_146 \
+    ppa_odm_etc_nolint_147 \
+    ppa_odm_etc_nolint_148 \
+    ppa_odm_etc_nolint_149 \
+    ppa_odm_etc_nolint_150 \
+    ppa_odm_etc_nolint_151 \
+    ppa_odm_etc_nolint_152 \
+    ppa_odm_etc_nolint_153 \
+    ppa_odm_etc_nolint_154 \
+    ppa_odm_etc_nolint_155 \
+    ppa_odm_etc_nolint_156 \
+    ppa_odm_etc_nolint_157 \
+    ppa_odm_etc_nolint_158 \
+    ppa_odm_etc_nolint_159 \
+    ppa_odm_etc_nolint_160 \
+    ppa_odm_etc_nolint_161 \
+    ppa_odm_etc_nolint_162 \
+    ppa_odm_etc_nolint_163 \
+    ppa_odm_etc_nolint_164 \
+    ppa_odm_etc_nolint_165 \
+    ppa_odm_etc_nolint_166 \
+    ppa_odm_etc_nolint_167 \
+    ppa_odm_etc_nolint_168 \
+    ppa_odm_etc_nolint_169 \
+    ppa_odm_etc_nolint_170 \
+    ppa_odm_etc_nolint_171 \
+    ppa_odm_etc_nolint_172 \
+    ppa_odm_etc_nolint_173 \
+    ppa_odm_etc_nolint_174 \
+    ppa_odm_etc_nolint_175 \
+    ppa_odm_etc_nolint_176 \
+    ppa_odm_etc_nolint_177 \
+    ppa_odm_etc_nolint_178 \
+    ppa_odm_etc_nolint_179 \
+    ppa_odm_etc_nolint_180 \
+    ppa_odm_etc_nolint_181 \
+    ppa_odm_etc_nolint_182 \
+    ppa_odm_etc_nolint_183 \
+    ppa_odm_etc_nolint_184 \
+    ppa_odm_etc_nolint_185 \
+    ppa_odm_etc_nolint_186 \
+    ppa_odm_etc_nolint_187 \
+    ppa_odm_etc_nolint_188 \
+    ppa_odm_etc_nolint_189 \
+    ppa_odm_etc_nolint_190 \
+    ppa_odm_etc_nolint_191 \
+    ppa_odm_etc_nolint_192 \
+    ppa_odm_etc_nolint_193 \
+    ppa_odm_etc_nolint_194 \
+    ppa_odm_etc_nolint_195 \
+    ppa_odm_etc_nolint_196 \
+    ppa_odm_etc_nolint_197 \
+    ppa_odm_etc_nolint_198 \
+    ppa_odm_etc_nolint_199 \
+    ppa_odm_etc_nolint_200 \
+    ppa_odm_etc_nolint_201 \
+    ppa_odm_etc_nolint_202 \
+    ppa_odm_etc_nolint_203 \
+    ppa_odm_etc_nolint_204 \
+    ppa_odm_etc_nolint_205 \
+    ppa_odm_etc_nolint_206 \
+    ppa_odm_etc_nolint_207 \
+    ppa_odm_etc_nolint_208 \
+    ppa_odm_etc_nolint_209 \
+    ppa_odm_etc_nolint_210 \
+    ppa_odm_etc_nolint_211 \
+    ppa_odm_etc_nolint_212 \
+    ppa_odm_etc_nolint_213 \
+    ppa_odm_etc_nolint_214 \
+    ppa_odm_etc_nolint_215 \
+    ppa_odm_etc_nolint_216 \
+    ppa_odm_etc_nolint_217 \
+    ppa_odm_etc_nolint_218 \
+    ppa_odm_etc_nolint_219 \
+    ppa_odm_etc_nolint_220 \
+    ppa_odm_etc_nolint_221 \
+    ppa_odm_etc_nolint_222 \
+    ppa_odm_etc_nolint_223 \
+    ppa_odm_etc_nolint_224 \
+    ppa_odm_etc_nolint_225 \
+    ppa_odm_etc_nolint_226 \
+    ppa_odm_etc_nolint_227 \
+    ppa_odm_etc_nolint_228 \
+    ppa_odm_etc_nolint_229 \
+    ppa_odm_etc_nolint_230 \
+    ppa_odm_etc_nolint_231 \
+    ppa_odm_etc_nolint_232 \
+    ppa_odm_etc_nolint_233 \
+    ppa_odm_etc_nolint_234 \
+    ppa_odm_etc_nolint_235 \
+    ppa_odm_etc_nolint_236 \
+    ppa_odm_etc_nolint_237 \
+    ppa_odm_etc_nolint_238 \
+    ppa_odm_etc_nolint_239 \
+    ppa_odm_etc_nolint_240 \
+    ppa_odm_etc_nolint_241 \
+    ppa_odm_etc_nolint_242 \
+    ppa_odm_etc_nolint_243 \
+    ppa_odm_etc_nolint_244 \
+    ppa_odm_etc_nolint_245 \
+    ppa_odm_etc_nolint_246 \
+    ppa_odm_etc_nolint_247 \
+    ppa_odm_etc_nolint_248 \
+    ppa_odm_etc_nolint_249 \
+    ppa_odm_etc_nolint_250 \
+    ppa_odm_etc_nolint_251 \
+    ppa_odm_etc_nolint_252 \
+    ppa_odm_etc_nolint_253 \
+    ppa_odm_etc_nolint_254 \
+    ppa_odm_etc_nolint_255 \
+    ppa_odm_etc_nolint_256 \
+    ppa_odm_etc_nolint_257 \
+    ppa_odm_etc_nolint_258 \
+    ppa_odm_etc_nolint_259 \
+    ppa_odm_etc_nolint_260 \
+    ppa_odm_etc_nolint_261 \
+    ppa_odm_etc_nolint_262 \
+    ppa_odm_etc_nolint_263 \
+    ppa_odm_etc_nolint_264 \
+    ppa_odm_etc_nolint_265 \
+    ppa_odm_etc_nolint_266 \
+    ppa_odm_etc_nolint_267 \
+    ppa_odm_etc_nolint_268 \
+    ppa_odm_etc_nolint_269 \
+    ppa_odm_etc_nolint_270 \
+    ppa_odm_etc_nolint_271 \
+    ppa_odm_etc_nolint_272 \
+    ppa_odm_etc_nolint_273 \
+    ppa_odm_etc_nolint_274 \
+    ppa_odm_etc_nolint_275 \
+    ppa_odm_etc_nolint_276 \
+    ppa_odm_etc_nolint_277 \
+    ppa_odm_etc_nolint_278 \
+    ppa_odm_etc_nolint_279 \
+    ppa_odm_etc_nolint_280 \
+    ppa_odm_etc_nolint_281 \
+    ppa_odm_etc_nolint_282 \
+    ppa_odm_etc_nolint_283 \
+    ppa_odm_etc_nolint_284 \
+    ppa_odm_etc_nolint_285 \
+    ppa_odm_etc_nolint_286 \
+    ppa_odm_etc_nolint_287 \
+    ppa_odm_etc_nolint_288 \
+    ppa_odm_etc_nolint_289 \
+    ppa_odm_etc_nolint_290 \
+    ppa_odm_etc_nolint_291 \
+    ppa_odm_etc_nolint_292 \
+    ppa_odm_etc_nolint_293 \
+    ppa_odm_etc_nolint_294 \
+    ppa_odm_etc_nolint_295 \
+    ppa_odm_etc_nolint_296 \
+    ppa_odm_etc_nolint_297 \
+    ppa_odm_etc_nolint_298 \
+    ppa_odm_etc_nolint_299 \
+    ppa_odm_etc_nolint_300 \
+    ppa_odm_etc_nolint_301 \
+    ppa_odm_etc_nolint_302 \
+    ppa_odm_etc_nolint_303 \
+    ppa_odm_etc_nolint_304 \
+    ppa_odm_etc_nolint_305 \
+    ppa_odm_etc_nolint_306 \
+    ppa_odm_etc_nolint_307 \
+    ppa_odm_etc_nolint_308 \
+    ppa_odm_etc_nolint_309 \
+    ppa_odm_etc_nolint_310 \
+    ppa_odm_etc_nolint_311 \
+    ppa_odm_etc_nolint_312 \
+    ppa_odm_etc_nolint_313 \
+    ppa_odm_etc_nolint_314 \
+    ppa_odm_etc_nolint_315 \
+    ppa_odm_etc_nolint_316 \
+    ppa_odm_etc_nolint_317 \
+    ppa_odm_etc_nolint_318 \
+    ppa_odm_etc_nolint_319 \
+    ppa_vendor_etc_nolint_320 \
+    libbase-v29 \
+    android.hardware.audio.common@5.0-util-v29 \
     mediacomm.kirin710 \
     pq.kirin710.ppa.c441fah \
     pq.kirin710.ppa.c441fzb \

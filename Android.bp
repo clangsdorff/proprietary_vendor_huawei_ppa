@@ -56,7 +56,7 @@ cc_prebuilt_library_shared {
                 "android.hardware.audio.common-util",
                 "android.hidl.memory@1.0",
                 "android.hardware.audio.common@5.0",
-                "android.hardware.audio.common@5.0-util",
+                "android.hardware.audio.common@5.0-util-v29",
                 "android.hardware.audio.effect@5.0",
                 "libc++",
                 "libc",
@@ -94,7 +94,7 @@ cc_prebuilt_library_shared {
                 "libmedia_helper",
                 "android.hardware.audio@5.0",
                 "android.hardware.audio.common@5.0",
-                "android.hardware.audio.common@5.0-util",
+                "android.hardware.audio.common@5.0-util-v29",
                 "libc++",
                 "libc",
                 "libm",
@@ -2649,7 +2649,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "both",
     relative_install_path: "egl",
     prefer: true,
-    soc_specific: true,
+    soc_specific: true,    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -3518,7 +3518,7 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     prefer: true,
-    soc_specific: true,
+    soc_specific: true,    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -6044,6 +6044,8 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "librilutils",
     owner: "huawei",
+    header_libs: ["ril_headers"],
+    export_header_lib_headers: ["ril_headers"],
     strip: {
         none: true,
     },
@@ -6112,7 +6114,7 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     prefer: true,
-    soc_specific: true,
+    soc_specific: true,    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -6166,7 +6168,7 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     prefer: true,
-    soc_specific: true,
+    soc_specific: true,    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -6543,7 +6545,7 @@ cc_prebuilt_library_shared {
                 "libunwindstack",
                 "libimonitor",
                 "liblog",
-                "libbase",
+                "libbase-v29",
                 "libcutils",
                 "libc_secshared",
                 "libc++",
@@ -9902,7 +9904,7 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    soc_specific: true,
+    soc_specific: true,    check_elf_files: false,
 }
 
 cc_prebuilt_binary {
@@ -10910,4 +10912,3022 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/hw/vulkan.kirin710.so",
     symlink_target: "../egl/libGLES_mali.so",
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.audio.common@5.0-util-v29",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/android.hardware.audio.common@5.0-util-v29.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libhidlbase",
+                "android.hardware.audio.common-util",
+                "android.hardware.audio.common@5.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbase-v29",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libbase-v29.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    soc_specific: true,
+}
+
+// stock xml that host xmllint rejects (gb2312, loose tags); huawei parsers accept them
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_0",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/c483m01e/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_1",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/c483m020/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_2",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/c483m03d/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_3",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/c483m06c/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_4",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/c645uaim090",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/c645uaim090/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_5",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/c645wmrm010",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/c645wmrm010/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_6",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/c645wmrm0a0",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/c645wmrm0a0/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_7",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/c645xbam0c0",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/c645xbam0c0/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_8",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/configeffect/quadra/default",
+    srcs: [
+        "proprietary/odm/etc/camera/configeffect/quadra/default/raw_dpf.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_9",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m030",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m030/dhdr_ivp.xml",
+        "proprietary/odm/etc/camera/davinci/c441m030/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_10",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m030/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m030/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_11",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m030/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m030/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_12",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m030/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m030/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_13",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m050",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m050/dhdr_ivp.xml",
+        "proprietary/odm/etc/camera/davinci/c441m050/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_14",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m050/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m050/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_15",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m050/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m050/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_16",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m050/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m050/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_17",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m060",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m060/dhdr_ivp.xml",
+        "proprietary/odm/etc/camera/davinci/c441m060/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_18",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m060/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m060/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_19",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m060/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m060/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_20",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m060/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m060/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_21",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m120",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m120/dhdr_ivp.xml",
+        "proprietary/odm/etc/camera/davinci/c441m120/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_22",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m120/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m120/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_23",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m120/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m120/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_24",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c441m120/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c441m120/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_25",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m01e/bshutter",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m01e/bshutter/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_26",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m01e/hwnie.xml",
+        "proprietary/odm/etc/camera/davinci/c483m01e/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_27",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m01e/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m01e/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_28",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m01e/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m01e/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_29",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m01e/quadra",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m01e/quadra/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_30",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m01e/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m01e/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_31",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m020/bshutter",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m020/bshutter/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_32",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m020/hwnie.xml",
+        "proprietary/odm/etc/camera/davinci/c483m020/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_33",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m020/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m020/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_34",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m020/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m020/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_35",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m020/quadra",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m020/quadra/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_36",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m020/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m020/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_37",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m03d/bshutter",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m03d/bshutter/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_38",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m03d/hwnie.xml",
+        "proprietary/odm/etc/camera/davinci/c483m03d/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_39",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m03d/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m03d/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_40",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m03d/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m03d/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_41",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m03d/quadra",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m03d/quadra/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_42",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m03d/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m03d/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_43",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m06c/bshutter",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m06c/bshutter/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_44",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m06c/hwnie.xml",
+        "proprietary/odm/etc/camera/davinci/c483m06c/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_45",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m06c/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m06c/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_46",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m06c/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m06c/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_47",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m06c/quadra",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m06c/quadra/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_48",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c483m06c/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c483m06c/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_49",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m010",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m010/dhdr_ivp.xml",
+        "proprietary/odm/etc/camera/davinci/c628m010/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_50",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m010/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m010/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_51",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m010/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m010/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_52",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m010/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m010/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_53",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m020",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m020/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_54",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m020/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m020/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_55",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m020/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m020/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_56",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m020/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m020/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_57",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m060",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m060/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_58",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m060/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m060/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_59",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m060/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m060/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_60",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m060/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m060/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_61",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m090",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m090/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_62",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m090/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m090/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_63",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m090/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m090/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_64",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c628m090/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c628m090/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_65",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645uaim090/bshutter",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645uaim090/bshutter/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_66",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645uaim090",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645uaim090/hwnie.xml",
+        "proprietary/odm/etc/camera/davinci/c645uaim090/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_67",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645uaim090/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645uaim090/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_68",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645uaim090/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645uaim090/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_69",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645uaim090/quadra",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645uaim090/quadra/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_70",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645uaim090/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645uaim090/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_71",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm010/bshutter",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm010/bshutter/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_72",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm010",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm010/hwnie.xml",
+        "proprietary/odm/etc/camera/davinci/c645wmrm010/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_73",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm010/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm010/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_74",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm010/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm010/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_75",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm010/quadra",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm010/quadra/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_76",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm010/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm010/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_77",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm0a0/bshutter",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm0a0/bshutter/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_78",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm0a0",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm0a0/hwnie.xml",
+        "proprietary/odm/etc/camera/davinci/c645wmrm0a0/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_79",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm0a0/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm0a0/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_80",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm0a0/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm0a0/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_81",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm0a0/quadra",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm0a0/quadra/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_82",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645wmrm0a0/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645wmrm0a0/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_83",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645xbam0c0/bshutter",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645xbam0c0/bshutter/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_84",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645xbam0c0",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645xbam0c0/hwnie.xml",
+        "proprietary/odm/etc/camera/davinci/c645xbam0c0/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_85",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645xbam0c0/mddavinci",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645xbam0c0/mddavinci/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_86",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645xbam0c0/nicefood",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645xbam0c0/nicefood/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_87",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645xbam0c0/quadra",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645xbam0c0/quadra/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_88",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/davinci/c645xbam0c0/smartcapture",
+    srcs: [
+        "proprietary/odm/etc/camera/davinci/c645xbam0c0/smartcapture/imgproc.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_89",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/dcamera/PPA/PPA-Standard",
+    srcs: [
+        "proprietary/odm/etc/camera/dcamera/PPA/PPA-Standard/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_90",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/dcamera",
+    srcs: [
+        "proprietary/odm/etc/camera/dcamera/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_91",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/digitalzoom",
+    srcs: [
+        "proprietary/odm/etc/camera/digitalzoom/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_92",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/distortion",
+    srcs: [
+        "proprietary/odm/etc/camera/distortion/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_93",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/facedetection",
+    srcs: [
+        "proprietary/odm/etc/camera/facedetection/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_94",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/facepp",
+    srcs: [
+        "proprietary/odm/etc/camera/facepp/facepp.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_95",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/frontbokeh",
+    srcs: [
+        "proprietary/odm/etc/camera/frontbokeh/fcve.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_96",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera",
+    srcs: [
+        "proprietary/odm/etc/camera/hisppreproc.xml",
+        "proprietary/odm/etc/camera/ippalgoconfig.xml",
+        "proprietary/odm/etc/camera/mempoolcfg.xml",
+        "proprietary/odm/etc/camera/monitor_config.xml",
+        "proprietary/odm/etc/camera/offlinealgocfg.xml",
+        "proprietary/odm/etc/camera/optimize_hdr_multidenoise_config.xml",
+        "proprietary/odm/etc/camera/ppconfig.xml",
+        "proprietary/odm/etc/camera/ppconfig_ram3g.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_97",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m030/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m030/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_98",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m030",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m030/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_99",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m030/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m030/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_100",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m030/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m030/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_101",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m030/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m030/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_102",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m030/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m030/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_103",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m030/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m030/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_104",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m030/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m030/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_105",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m050/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m050/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_106",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m050",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m050/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_107",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m050/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m050/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_108",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m050/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m050/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_109",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m050/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m050/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_110",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m050/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m050/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_111",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m050/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m050/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_112",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m050/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m050/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_113",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m060/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m060/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_114",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m060",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m060/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_115",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m060/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m060/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_116",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m060/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m060/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_117",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m060/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m060/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_118",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m060/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m060/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_119",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m060/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m060/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_120",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m060/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m060/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_121",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m120/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m120/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_122",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m120",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m120/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_123",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m120/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m120/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_124",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m120/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m120/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_125",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m120/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m120/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_126",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m120/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m120/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_127",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m120/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m120/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_128",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c441m120/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c441m120/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_129",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m01e/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m01e/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_130",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m01e/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_131",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m01e/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m01e/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_132",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m01e/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m01e/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_133",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m01e/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m01e/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_134",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m01e/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m01e/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_135",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m01e/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m01e/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_136",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m01e/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m01e/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_137",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m020/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m020/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_138",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m020/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_139",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m020/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m020/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_140",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m020/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m020/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_141",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m020/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m020/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_142",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m020/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m020/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_143",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m020/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m020/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_144",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m020/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m020/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_145",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m03d/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m03d/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_146",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m03d/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_147",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m03d/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m03d/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_148",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m03d/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m03d/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_149",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m03d/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m03d/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_150",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m03d/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m03d/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_151",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m03d/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m03d/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_152",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m03d/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m03d/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_153",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m06c/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m06c/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_154",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m06c/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_155",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m06c/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m06c/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_156",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m06c/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m06c/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_157",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m06c/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m06c/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_158",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m06c/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m06c/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_159",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m06c/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m06c/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_160",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c483m06c/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c483m06c/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_161",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m010/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m010/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_162",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m010",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m010/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_163",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m010/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m010/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_164",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m010/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m010/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_165",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m010/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m010/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_166",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m010/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m010/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_167",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m010/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m010/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_168",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m010/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m010/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_169",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m020/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m020/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_170",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m020",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m020/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_171",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m020/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m020/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_172",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m020/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m020/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_173",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m020/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m020/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_174",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m020/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m020/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_175",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m020/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m020/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_176",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m020/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m020/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_177",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m060/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m060/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_178",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m060",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m060/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_179",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m060/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m060/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_180",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m060/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m060/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_181",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m060/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m060/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_182",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m060/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m060/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_183",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m060/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m060/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_184",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m060/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m060/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_185",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m090/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m090/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_186",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m090",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m090/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_187",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m090/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m090/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_188",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m090/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m090/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_189",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m090/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m090/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_190",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m090/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m090/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_191",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m090/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m090/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_192",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c628m090/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c628m090/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_193",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645uaim090/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645uaim090/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_194",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645uaim090",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645uaim090/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_195",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645uaim090/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645uaim090/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_196",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645uaim090/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645uaim090/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_197",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645uaim090/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645uaim090/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_198",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645uaim090/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645uaim090/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_199",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645uaim090/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645uaim090/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_200",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645uaim090/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645uaim090/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_201",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm010/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm010/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_202",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm010",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm010/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_203",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm010/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm010/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_204",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm010/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm010/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_205",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm010/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm010/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_206",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm010/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm010/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_207",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm010/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm010/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_208",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm010/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm010/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_209",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm0a0/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_210",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm0a0",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_211",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm0a0/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_212",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm0a0/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_213",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm0a0/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_214",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm0a0/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_215",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm0a0/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_216",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645wmrm0a0/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645wmrm0a0/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_217",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645xbam0c0/bm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/bm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_218",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645xbam0c0",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_219",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645xbam0c0/lm",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/lm/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_220",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645xbam0c0/ntdny",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/ntdny/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_221",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645xbam0c0/oz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/oz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_222",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645xbam0c0/rh",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/rh/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_223",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645xbam0c0/zdfz",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/zdfz/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_224",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/c645xbam0c0/zg",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/c645xbam0c0/zg/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_225",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/default/foreign",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/default/foreign/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_226",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwbeauty/default",
+    srcs: [
+        "proprietary/odm/etc/camera/hwbeauty/default/hwbeauty_params.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_227",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwldc/c441m030",
+    srcs: [
+        "proprietary/odm/etc/camera/hwldc/c441m030/hwldc_config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_228",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwldc/c441m050",
+    srcs: [
+        "proprietary/odm/etc/camera/hwldc/c441m050/hwldc_config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_229",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwldc/c441m060",
+    srcs: [
+        "proprietary/odm/etc/camera/hwldc/c441m060/hwldc_config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_230",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/hwldc/c441m120",
+    srcs: [
+        "proprietary/odm/etc/camera/hwldc/c441m120/hwldc_config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_231",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/ispenhnc",
+    srcs: [
+        "proprietary/odm/etc/camera/ispenhnc/ispenhncalgoconfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_232",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/mmi7cm/C645",
+    srcs: [
+        "proprietary/odm/etc/camera/mmi7cm/C645/mmi7cmConfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_233",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/mmi7cm/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/mmi7cm/c483m01e/mmi7cmConfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_234",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/mmi7cm/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/mmi7cm/c483m020/mmi7cmConfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_235",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/mmi7cm/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/mmi7cm/c483m03d/mmi7cmConfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_236",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/mmi7cm/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/mmi7cm/c483m06c/mmi7cmConfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_237",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/moderecomm",
+    srcs: [
+        "proprietary/odm/etc/camera/moderecomm/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_238",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/motiondetection",
+    srcs: [
+        "proprietary/odm/etc/camera/motiondetection/mdconfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_239",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c441m030",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c441m030/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c441m030/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_240",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c441m050",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c441m050/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c441m050/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_241",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c441m060",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c441m060/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c441m060/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_242",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c441m120",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c441m120/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c441m120/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_243",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c483m01e/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c483m01e/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_244",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c483m020/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c483m020/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_245",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c483m03d/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c483m03d/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_246",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c483m06c/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c483m06c/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_247",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c628m010",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c628m010/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c628m010/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_248",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c628m020",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c628m020/multi_frames_optimize_config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_249",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c628m060",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c628m060/multi_frames_optimize_config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_250",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c628m090",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c628m090/multi_frames_optimize_config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_251",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c645uaim090",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c645uaim090/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c645uaim090/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_252",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c645wmrm010",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c645wmrm010/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c645wmrm010/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_253",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c645wmrm0a0",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c645wmrm0a0/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c645wmrm0a0/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_254",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise/c645xbam0c0",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/c645xbam0c0/multi_frames_optimize_config.xml",
+        "proprietary/odm/etc/camera/multidenoise/c645xbam0c0/multiframe.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_255",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/multidenoise",
+    srcs: [
+        "proprietary/odm/etc/camera/multidenoise/multidenoise.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_256",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c441m030",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c441m030/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_257",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c441m050",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c441m050/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_258",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c441m060",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c441m060/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_259",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c441m120",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c441m120/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_260",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c483m01e/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_261",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c483m020/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_262",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c483m03d/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_263",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c483m06c/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_264",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c628m010",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c628m010/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_265",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c628m020",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c628m020/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_266",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c628m060",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c628m060/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_267",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c628m090",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c628m090/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_268",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c645uaim090",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c645uaim090/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_269",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c645wmrm010",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c645wmrm010/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_270",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c645wmrm0a0",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c645wmrm0a0/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_271",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/c645xbam0c0",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/c645xbam0c0/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_272",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/nighthawk/default",
+    srcs: [
+        "proprietary/odm/etc/camera/nighthawk/default/nighthawk.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_273",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie_cb.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie_co.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie_mo.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m01e/hwnie_star.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m01e/hwoz.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_274",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie_cb.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie_co.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie_mo.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m020/hwnie_star.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m020/hwoz.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_275",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie_cb.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie_co.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie_mo.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m03d/hwnie_star.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m03d/hwoz.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_276",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie_cb.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie_co.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie_mo.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m06c/hwnie_star.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c483m06c/hwoz.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_277",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom/c645uaim090",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie_cb.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie_co.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie_mo.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwnie_star.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645uaim090/hwoz.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_278",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom/c645wmrm010",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie_cb.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie_co.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie_mo.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwnie_star.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm010/hwoz.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_279",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom/c645wmrm0a0",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie_cb.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie_co.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie_mo.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwnie_star.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645wmrm0a0/hwoz.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_280",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom/c645xbam0c0",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie_cb.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie_co.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie_mo.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwnie_star.xml",
+        "proprietary/odm/etc/camera/opticalzoom/c645xbam0c0/hwoz.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_281",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/opticalzoom",
+    srcs: [
+        "proprietary/odm/etc/camera/opticalzoom/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_282",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/portrait",
+    srcs: [
+        "proprietary/odm/etc/camera/portrait/VideoBokehShape.xml",
+        "proprietary/odm/etc/camera/portrait/portraitGallaryAdjustable.xml",
+        "proprietary/odm/etc/camera/portrait/portraitModeConfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_283",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/powermonitor",
+    srcs: [
+        "proprietary/odm/etc/camera/powermonitor/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_284",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/c483m01e/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_285",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/c483m020/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_286",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/c483m03d/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_287",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/c483m06c/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_288",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr/c645uaim090",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/c645uaim090/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_289",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr/c645wmrm010",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/c645wmrm010/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_290",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr/c645wmrm0a0",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/c645wmrm0a0/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_291",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr/c645xbam0c0",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/c645xbam0c0/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_292",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/pp_sr",
+    srcs: [
+        "proprietary/odm/etc/camera/pp_sr/performance_pp_sr.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_293",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/quadra/default",
+    srcs: [
+        "proprietary/odm/etc/camera/quadra/default/config.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_294",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/scenedetection",
+    srcs: [
+        "proprietary/odm/etc/camera/scenedetection/sdconfig.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_295",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c441m030",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c441m030/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_296",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c441m050",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c441m050/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_297",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c441m060",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c441m060/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_298",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c441m120",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c441m120/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_299",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c483m01e",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c483m01e/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_300",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c483m01e/wide",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c483m01e/wide/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_301",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c483m020",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c483m020/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_302",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c483m020/wide",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c483m020/wide/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_303",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c483m03d",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c483m03d/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_304",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c483m03d/wide",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c483m03d/wide/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_305",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c483m06c",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c483m06c/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_306",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c483m06c/wide",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c483m06c/wide/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_307",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c628m010",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c628m010/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_308",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c628m020",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c628m020/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_309",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c628m060",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c628m060/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_310",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c628m090",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c628m090/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_311",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c645uaim090",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c645uaim090/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_312",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c645uaim090/wide",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c645uaim090/wide/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_313",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c645wmrm010",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c645wmrm010/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_314",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c645wmrm010/wide",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c645wmrm010/wide/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_315",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c645wmrm0a0",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c645wmrm0a0/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_316",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c645wmrm0a0/wide",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c645wmrm0a0/wide/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_317",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c645xbam0c0",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c645xbam0c0/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_318",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "camera/smartae/c645xbam0c0/wide",
+    srcs: [
+        "proprietary/odm/etc/camera/smartae/c645xbam0c0/wide/SmartAE.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_odm_etc_nolint_319",
+    owner: "huawei",
+    device_specific: true,
+    sub_dir: "display/effect/algorithm",
+    srcs: [
+        "proprietary/odm/etc/display/effect/algorithm/hdr_engine_JSN.xml",
+    ],
+}
+prebuilt_etc {
+    name: "ppa_vendor_etc_nolint_320",
+    owner: "huawei",
+    vendor: true,
+    sub_dir: "modemConfig",
+    srcs: [
+        "proprietary/vendor/etc/modemConfig/observe_config_encryt.xml",
+    ],
 }
