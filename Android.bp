@@ -13941,6 +13941,67 @@ cc_prebuilt_binary {
     prefer: true,
 }
 
+cc_prebuilt_library_shared {
+    name: "android.hardware.keymaster@3.0-impl",
+    stem: "android.hardware.keymaster@3.0-impl",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/hw/android.hardware.keymaster@3.0-impl.so"],
+            shared_libs: [
+                "liblog",
+                "libcrypto-v29",
+                "libhidlbase",
+                "libutils",
+                "libcutils",
+                "libhardware",
+                "libkeymaster3device",
+                "android.hardware.keymaster@3.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    soc_specific: true,
+    prefer: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "android.hardware.gatekeeper@1.0-impl",
+    stem: "android.hardware.gatekeeper@1.0-impl",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so"],
+            shared_libs: [
+                "android.hardware.gatekeeper@1.0",
+                "libhardware",
+                "libhidlbase",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    soc_specific: true,
+    prefer: true,
+}
+
 sh_binary {
     name: "start_connectivity_hi1102a",
     src: "proprietary/vendor/bin/start_connectivity_hi1102a",
