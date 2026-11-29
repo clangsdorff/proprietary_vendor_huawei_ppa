@@ -34,81 +34,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.audio.effect@5.0-impl",
-    owner: "huawei",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.audio.effect@5.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libeffects",
-                "libfmq",
-                "libhidlbase",
-                "libhidlmemory",
-                "liblog",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "android.hidl.memory@1.0",
-                "android.hardware.audio.common@5.0",
-                "android.hardware.audio.common@5.0-util-v29",
-                "android.hardware.audio.effect@5.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.audio@5.0-impl",
-    owner: "huawei",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.audio@5.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libfmq",
-                "libhardware",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "android.hardware.audio.common-util",
-                "libmedia_helper",
-                "android.hardware.audio@5.0",
-                "android.hardware.audio.common@5.0",
-                "android.hardware.audio.common@5.0-util-v29",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "android.hardware.bluetooth.a2dp@1.0_v29",
     stem: "android.hardware.bluetooth.a2dp@1.0",
     owner: "huawei",
@@ -10689,34 +10614,6 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/hw/vulkan.kirin710.so",
     symlink_target: "../egl/libGLES_mali.so",
-}
-
-cc_prebuilt_library_shared {
-    name: "android.hardware.audio.common@5.0-util-v29",
-    owner: "huawei",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.audio.common@5.0-util-v29.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libutils",
-                "libhidlbase",
-                "android.hardware.audio.common-util",
-                "android.hardware.audio.common@5.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    soc_specific: true,
 }
 
 cc_prebuilt_library_shared {

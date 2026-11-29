@@ -1149,8 +1149,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     activity_recognition.default_vendor \
-    android.hardware.audio.effect@5.0-impl \
-    android.hardware.audio@5.0-impl \
     android.hardware.bluetooth.a2dp@1.0_v29 \
     android.hardware.camera.provider@2.4-external \
     android.hardware.camera.provider@2.4-impl \
@@ -1675,7 +1673,6 @@ PRODUCT_PACKAGES += \
     ppa_vendor_etc_nolint_320 \
     ppa_vendor_etc_nolint_321 \
     libbase-v29 \
-    android.hardware.audio.common@5.0-util-v29 \
     mediacomm.kirin710 \
     pq.kirin710.ppa.c441fah \
     pq.kirin710.ppa.c441fzb \
