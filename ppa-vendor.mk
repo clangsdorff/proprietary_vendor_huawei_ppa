@@ -1344,6 +1344,7 @@ PRODUCT_PACKAGES += \
     libwifi-hal_ppa \
     libwifi_bcm \
     libwifi_ext.default \
+    libwifi_wapi_hisi \
     libxcollie \
     ppa_odm_etc_nolint_0 \
     ppa_odm_etc_nolint_1 \
@@ -1767,6 +1768,7 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.wifi@1.0 \
     vendor.huawei.hardware.wifi@1.1 \
     vendor.huawei.hardware.wifi@1.1-impl \
+    vendor.huawei.hardware.wifi.supplicant@3.0 \
     CameraDaemon \
     activity_recognition_service \
     android.hardware.drm@1.2-service.widevine_vendor \
@@ -1808,5 +1810,6 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.sensors@1.0-service \
     vendor.huawei.hardware.tp@1.0-service \
     vendor.huawei.hardware.wifi@1.1-service \
+    wpa_supplicant_hisi \
     vulkan.kirin710_32 \
     vulkan.kirin710_64

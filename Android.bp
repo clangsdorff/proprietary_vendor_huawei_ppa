@@ -14007,3 +14007,100 @@ sh_binary {
     src: "proprietary/vendor/bin/start_connectivity_hi1102a",
     soc_specific: true,
 }
+
+cc_prebuilt_binary {
+    name: "wpa_supplicant_hisi",
+    owner: "huawei",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/wpa_supplicant_hisi",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc_secshared",
+                "libcrypto-v29",
+                "libssl-v29",
+                "libkeystore-wifi-hidl",
+                "libkeystore-engine-wifi-hidl",
+                "libnl",
+                "libchrlog",
+                "libpf_oneimage_hisi",
+                "android.hardware.wifi.supplicant@1.0",
+                "android.hardware.wifi.supplicant@1.1",
+                "android.hardware.wifi.supplicant@1.2",
+                "vendor.huawei.hardware.wifi.supplicant@3.0",
+                "libhidlbase",
+                "libutils",
+                "libbase",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.huawei.hardware.wifi.supplicant@3.0",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.huawei.hardware.wifi.supplicant@3.0.so",
+            ],
+            shared_libs: [
+                "android.hardware.wifi.supplicant@1.0",
+                "android.hardware.wifi.supplicant@1.1",
+                "android.hardware.wifi.supplicant@1.2",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libwifi_wapi_hisi",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libwifi_wapi_hisi.so",
+            ],
+            shared_libs: [
+                "libc_sec_hisi_connectivity",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
