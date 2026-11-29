@@ -1150,17 +1150,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     activity_recognition.default_vendor \
     android.hardware.bluetooth.a2dp@1.0_v29 \
-    android.hardware.camera.provider@2.4-external \
-    android.hardware.camera.provider@2.4-impl \
-    android.hardware.camera.provider@2.4-legacy \
     audio.primary.hisi \
-    camera.device@1.0-impl \
-    camera.device@3.2-impl \
-    camera.device@3.3-impl \
-    camera.device@3.4-external-impl \
-    camera.device@3.4-impl \
-    camera.device@3.5-external-impl \
-    camera.device@3.5-impl \
     displayeffect.kirin710 \
     gatekeeper.kirin710 \
     gps.1102a.default \
