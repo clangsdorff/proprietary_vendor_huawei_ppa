@@ -1264,6 +1264,56 @@ PRODUCT_PACKAGES += \
     libc_secshared \
     libcamera_perftrace \
     libcamerabuffer \
+    libBestShot \
+    libCropOffset \
+    libFaceBeautyMeiwo \
+    libHW_BShutter \
+    libHwDocDetection \
+    libHwFaceAttributes \
+    libLaserSelfCali \
+    libSmartAE \
+    libSuperVideo \
+    libVideoDenoise \
+    libaiX \
+    libaiq \
+    libback_ground_adj \
+    libcamera_algo \
+    libcamera_ivp \
+    libcie \
+    libcontrastCal \
+    libdcamera_capture \
+    libdcamera_disptodepth \
+    libdcamera_distortion \
+    libdcamera_effect \
+    libdcamera_sr \
+    libdcamera_stream \
+    libdcamera_visual_effect \
+    libfacedetection \
+    libfairlight \
+    libfairlight_ai \
+    libfairlight_ipu \
+    libfcamera_visual_effect \
+    libhiai_hidl \
+    libhorizondetect \
+    libimedia_filters \
+    libispenhnc \
+    libmorpho_effect_library5 \
+    libmotionEstimation \
+    libmotiondetect \
+    libmrc_cg_mfdenoise \
+    libmrc_cg_niceFood \
+    libmrc_cg_postprocess \
+    libmrc_cg_postprocess_ivp \
+    libmrc_cg_sz \
+    libncnnACC \
+    librawhdr \
+    libscenedetection \
+    libsegmentationmask \
+    libvenuscropimageface \
+    libvidhance \
+    libyuv-v29 \
+    vendor.huawei.hardware.hwfactoryinterface@1.0 \
+    vendor.huawei.hardware.hwfactoryinterface@1.1 \
     libchrlog \
     libcommril \
     libcommunication_api \
