@@ -1774,7 +1774,6 @@ PRODUCT_PACKAGES += \
     hisecd \
     hivwserver \
     iked \
-    irqbalance \
     mac_addr_normalization \
     modemchr \
     oam_hisi \
