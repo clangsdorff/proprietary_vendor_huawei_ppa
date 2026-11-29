@@ -1155,8 +1155,6 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-external \
     android.hardware.camera.provider@2.4-impl \
     android.hardware.camera.provider@2.4-legacy \
-    android.hardware.graphics.allocator@2.0-impl \
-    android.hardware.graphics.mapper@2.0-impl-2.1 \
     android.hardware.soundtrigger@2.0-impl_vendor \
     audio.primary.hisi \
     camera.device@1.0-impl \
@@ -1781,7 +1779,6 @@ PRODUCT_PACKAGES += \
     CameraDaemon \
     activity_recognition_service \
     android.hardware.drm@1.2-service.widevine_vendor \
-    android.hardware.graphics.allocator@2.0-service \
     android.hardware.graphics.composer@2.2-service \
     aptouch_daemon \
     atcmdserver \
