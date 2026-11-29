@@ -1134,7 +1134,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C441FAH.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1166,7 +1166,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C441FZB.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1198,7 +1198,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C441UVO.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1230,7 +1230,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C483DBC.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1262,7 +1262,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C483DVY.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1294,7 +1294,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C562EOY.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1326,7 +1326,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C562QVV.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1358,7 +1358,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C562YGA.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1390,7 +1390,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C585GFIP.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1422,7 +1422,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C585WGUP.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1454,7 +1454,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C628BDH.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1486,7 +1486,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C628JWG.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1518,7 +1518,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C628UVO.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1550,7 +1550,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C645UAI.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1582,7 +1582,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C645WMR.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1614,7 +1614,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C645XBA.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1646,7 +1646,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C648EOY.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1678,7 +1678,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.p.C648YGA.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1710,7 +1710,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C441FAH.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1743,7 +1743,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C441FZB.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1776,7 +1776,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C441UVO.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1809,7 +1809,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C483DBC.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1842,7 +1842,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C483DVY.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1875,7 +1875,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C562EOY.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1908,7 +1908,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C562QVV.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1941,7 +1941,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C562YGA.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -1974,7 +1974,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C585GFIP.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2007,7 +2007,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C585WGUP.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2040,7 +2040,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C628BDH.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2073,7 +2073,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C628JWG.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2106,7 +2106,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C628UVO.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2139,7 +2139,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C645UAI.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2172,7 +2172,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C645WMR.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2205,7 +2205,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C645XBA.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2238,7 +2238,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C648EOY.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2271,7 +2271,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/hwcam/hwcam.kirin710.PPA.s.C648YGA.so",
             ],
             shared_libs: [
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhidlbase",
                 "libcutils",
                 "libutils",
@@ -2327,7 +2327,7 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "android.frameworks.sensorservice@1.0",
                 "android.hardware.sensors@1.0",
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "vendor.huawei.hardware.ai@1.0",
                 "vendor.huawei.hardware.sensors@1.0",
                 "vendor.huawei.hardware.camera.camResource@1.2",
@@ -2350,6 +2350,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     relative_install_path: "hwcam",
     prefer: true,
+    check_elf_files: false,
     device_specific: true,
 }
 
@@ -4340,7 +4341,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "liblog",
                 "libc_secshared",
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libhwlog",
                 "libc++",
                 "libc",
@@ -14093,6 +14094,255 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libc_sec_hisi_connectivity",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudio_custom",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudio_custom.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libtinyalsa",
+                "libsmartpakit",
+                "libnvme",
+                "libc_secshared",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudio_custom_v2",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudio_custom_v2.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc_secshared",
+                "libsmartpakit",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudio_utils",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudio_utils.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc_secshared",
+                "libxml2",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaudiodump",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libaudiodump.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libtinyalsa",
+                "libaudioutils",
+                "libc_secshared",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbt-vendor",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libbt-vendor.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libnvme",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libbt-vendor-hisi",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libbt-vendor-hisi.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libpf_customize_hisi",
+                "libpf_oneimage_hisi",
+                "libc_sec_hisi_connectivity",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libhuaweiaudioeffectutil",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libhuaweiaudioeffectutil.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libtinyalsa",
+                "libc_secshared",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsmartpakit",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libsmartpakit.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc_secshared",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libtinyxml2-v29",
+    owner: "huawei",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libtinyxml2-v29.so",
+            ],
+            shared_libs: [
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",

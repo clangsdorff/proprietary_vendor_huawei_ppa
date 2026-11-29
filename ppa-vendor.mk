@@ -1340,6 +1340,15 @@ PRODUCT_PACKAGES += \
     libstp \
     libteec_vendor \
     libthpinterface \
+    libaudio_custom \
+    libaudio_custom_v2 \
+    libaudio_utils \
+    libaudiodump \
+    libbt-vendor \
+    libbt-vendor-hisi \
+    libhuaweiaudioeffectutil \
+    libsmartpakit \
+    libtinyxml2-v29 \
     libui-v29 \
     libwifi-hal_ppa \
     libwifi_bcm \
