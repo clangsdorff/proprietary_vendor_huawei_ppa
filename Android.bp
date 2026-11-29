@@ -34,36 +34,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.bluetooth.a2dp@1.0_v29",
-    stem: "android.hardware.bluetooth.a2dp@1.0",
-    owner: "huawei",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/android.hardware.bluetooth.a2dp@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "audio.primary.hisi",
     owner: "huawei",
     strip: {
@@ -9636,44 +9606,6 @@ cc_prebuilt_binary {
     strip: {
         none: true,
     },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.huawei.hardware.audio@5.0-service",
-    owner: "huawei",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.huawei.hardware.audio@5.0-service",
-            ],
-            shared_libs: [
-                "libbinder-v29",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "android.hardware.audio@5.0",
-                "android.hardware.audio.common@5.0",
-                "android.hardware.audio.effect@5.0",
-                "android.hardware.bluetooth.a2dp@1.0_v29",
-                "android.hardware.bluetooth.audio@2.0",
-                "android.hardware.soundtrigger@2.0",
-                "vendor.huawei.hardware.audioremote@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
 }

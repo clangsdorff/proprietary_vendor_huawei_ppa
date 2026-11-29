@@ -1149,7 +1149,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     activity_recognition.default_vendor \
-    android.hardware.bluetooth.a2dp@1.0_v29 \
     audio.primary.hisi \
     displayeffect.kirin710 \
     gatekeeper.kirin710 \
@@ -1786,7 +1785,6 @@ PRODUCT_PACKAGES += \
     start_connectivity_hi1102a \
     teecd \
     tpd \
-    vendor.huawei.hardware.audio@5.0-service \
     vendor.huawei.hardware.bluetooth@1.0-service \
     vendor.huawei.hardware.gnss@2.0-service \
     vendor.huawei.hardware.graphics.mediacomm@2.0-service \
