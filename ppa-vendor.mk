@@ -1775,7 +1775,6 @@ PRODUCT_PACKAGES += \
     CameraDaemon \
     activity_recognition_service \
     android.hardware.drm@1.2-service.widevine_vendor \
-    android.hardware.graphics.composer@2.2-service \
     aptouch_daemon \
     atcmdserver \
     fusion_daemon \
