@@ -1155,7 +1155,6 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-external \
     android.hardware.camera.provider@2.4-impl \
     android.hardware.camera.provider@2.4-legacy \
-    android.hardware.soundtrigger@2.0-impl_vendor \
     audio.primary.hisi \
     camera.device@1.0-impl \
     camera.device@3.2-impl \
