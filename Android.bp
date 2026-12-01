@@ -5141,7 +5141,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "liblog",
                 "libperfhub",
-                "libtinyxml2",
+                "libtinyxml2-v29",
                 "libc++",
                 "libc",
                 "libm",
