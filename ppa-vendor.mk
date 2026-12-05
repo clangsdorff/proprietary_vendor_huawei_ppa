@@ -1052,7 +1052,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/init/hinetmanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hinetmanager.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/hisecd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hisecd.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/modemchr_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/modemchr_service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.audio@5.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.audio@5.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.hisupl@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.hisupl@1.0-service.rc \
@@ -1741,7 +1740,6 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.ai@2.1 \
     vendor.huawei.hardware.ai@3.0 \
     vendor.huawei.hardware.ai@3.1 \
-    vendor.huawei.hardware.audioremote@1.0 \
     vendor.huawei.hardware.biometrics.hwfacerecognize@1.0 \
     vendor.huawei.hardware.biometrics.hwfacerecognize@1.1 \
     vendor.huawei.hardware.biometrics.hwsecurefacerecognize@1.0 \
