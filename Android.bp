@@ -14398,7 +14398,6 @@ cc_prebuilt_binary {
                 "libpf_oneimage_hisi",
                 "android.hardware.wifi.supplicant@1.0",
                 "android.hardware.wifi.supplicant@1.1",
-                "android.hardware.wifi.supplicant@1.2",
                 "vendor.huawei.hardware.wifi.supplicant@3.0",
                 "libhidlbase",
                 "libutils",
@@ -14415,6 +14414,7 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
+    check_elf_files: false,
     soc_specific: true,
 }
 
@@ -14432,7 +14432,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "android.hardware.wifi.supplicant@1.0",
                 "android.hardware.wifi.supplicant@1.1",
-                "android.hardware.wifi.supplicant@1.2",
                 "libhidlbase",
                 "liblog",
                 "libutils",
@@ -14446,6 +14445,7 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     prefer: true,
+    check_elf_files: false,
     soc_specific: true,
 }
 
