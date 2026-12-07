@@ -1,8 +1,0 @@
-# Service for mdoemchr
-service modemchr_service /vendor/bin/modemchr -m 1
-    class late_start
-    user root
-    group system
-    disabled
-    oneshot
-    writepid /dev/cpuset/system-background/tasks /dev/stune/system-background/tasks
