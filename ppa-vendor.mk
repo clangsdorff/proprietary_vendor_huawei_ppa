@@ -1011,12 +1011,10 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/camera/watermark/param.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/watermark/param.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/config/gnss_config_hisi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/config/gnss_config_hisi.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/config/gnss_lss_config_thirdparty.bin:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/config/gnss_lss_config_thirdparty.bin \
-    vendor/huawei/ppa/proprietary/vendor/etc/gnss/config/gnss_lss_config_thirdparty_with_gal.bin:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/config/gnss_lss_config_thirdparty_with_gal.bin \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/config/gnss_lss_rfg_key_thirdparty.pem:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/config/gnss_lss_rfg_key_thirdparty.pem \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/config/gnss_lss_slp_thirdparty.p12:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/config/gnss_lss_slp_thirdparty.p12 \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/config/gnss_lss_slp_thirdparty_with_gal.p12:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/config/gnss_lss_slp_thirdparty_with_gal.p12 \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/config/gnss_suplconfig_hisi.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/config/gnss_suplconfig_hisi.xml \
-    vendor/huawei/ppa/proprietary/vendor/etc/gnss/gnss_lss_thirdparty.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gnss_lss_thirdparty.conf \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/license.key:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/license.key \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/pgnss_rxn_1102a.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/pgnss_rxn_1102a.conf \
     vendor/huawei/ppa/proprietary/vendor/etc/gnss/rmd/c/a_1:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/rmd/c/a_1 \
@@ -1037,33 +1035,11 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/hiai/default/ai_framework.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hiai/default/ai_framework.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/hiai/default/ai_server.properties:$(TARGET_COPY_OUT_VENDOR)/etc/hiai/default/ai_server.properties \
     vendor/huawei/ppa/proprietary/vendor/etc/DroidSansFallbackTui.ttf:$(TARGET_COPY_OUT_VENDOR)/etc/DroidSansFallbackTui.ttf \
-    vendor/huawei/ppa/proprietary/vendor/etc/hisecd/scd.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hisecd/scd.conf \
-    vendor/huawei/ppa/proprietary/vendor/etc/hisecd/stp.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hisecd/stp.conf \
-    vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/default.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/default.conf \
-    vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/ikedconfig.ini:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/ikedconfig.ini \
-    vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/racoon2.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/racoon2.conf \
-    vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/root_cert/21603.cer:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/root_cert/21603.cer \
-    vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/tunnel_ike.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/tunnel_ike.conf \
-    vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/tunnel_ike_natt.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/tunnel_ike_natt.conf \
-    vendor/huawei/ppa/proprietary/vendor/etc/ikedconfig/vals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/ikedconfig/vals.conf \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/activity_recognition_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/activity_recognition_service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/android.hardware.drm@1.2-service-lazy.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.2-service-lazy.widevine.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/aptouch_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/aptouch_daemon.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/hinetmanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hinetmanager.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/hisecd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hisecd.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/modemchr_service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/modemchr_service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.hisupl@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.hisupl@1.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.hwdisplay.displayengine@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.hwdisplay.displayengine@1.2-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.hwdisplay@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.hwdisplay@1.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.hwsecurity-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.hwsecurity-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.libteec@3.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.libteec@3.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.modempatch@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.modempatch@1.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.otasimlock@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.otasimlock@1.1-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.perfgenius@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.perfgenius@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.sensors@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.sensors@1.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.tp@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.tp@1.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.wifi@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.wifi@1.1-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/balong/FieldTest.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/balong/FieldTest.cfg \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/balong/basic_name:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/balong/basic_name \
@@ -1146,17 +1122,13 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/firmware/wifi_cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi_cfg
 
 PRODUCT_PACKAGES += \
-    activity_recognition.default_vendor \
     audio.primary.hisi \
-    displayeffect.kirin710 \
     gatekeeper.kirin710 \
     gps.1102a.default \
     gps.hi1102.default \
     gralloc.kirin710 \
     hicam.hal.bz \
     hicam.hal.service \
-    hisupl.hi1102.default \
-    hw_touchscreen.default \
     hwcam.ddt \
     hwcam.hi1336.pd \
     hwcam.imx258.pd \
@@ -1214,36 +1186,6 @@ PRODUCT_PACKAGES += \
     libSonyPDLibrary \
     lib_softap_hw \
     lib_wifi_sar \
-    libafehalASOK9A1100 \
-    libafehalASOK9A1110 \
-    libafehalASOK9A1300 \
-    libafehalASOK9C1200 \
-    libafehalASOK9D1300 \
-    libafehalASOK9D1310 \
-    libafehalASOK9J1200 \
-    libafehalD160970900 \
-    libafehalD160970910 \
-    libafehalD160970920 \
-    libafehalHARY691100 \
-    libafehalHARY771100 \
-    libafehalHARY861100 \
-    libafehalHULK772700 \
-    libafehalHULK911100 \
-    libafehalJACK691300 \
-    libafehalJACK771100 \
-    libafehalJACK771300 \
-    libafehalJHSN591300 \
-    libafehalJHSN691100 \
-    libafehalJHSN691300 \
-    libafehalJHSN771100 \
-    libafehalJHSN771300 \
-    libafehalJHSN861300 \
-    libafehalPOTR691100 \
-    libafehalPOTR771100 \
-    libafehalPOTR861300 \
-    libafehalSTAK691300 \
-    libafehalSTAK772700 \
-    libafehalSTAK911100 \
     libai_caffe \
     libai_client \
     libai_crypto \
@@ -1314,11 +1256,7 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.hwfactoryinterface@1.1 \
     libchrlog \
     libcommril \
-    libcommunication_api \
-    libconn_factory_test \
     libcrypto-v29 \
-    libdisplay_hdr_engine \
-    libfaccommon_share \
     libfacsignedapi_share \
     libgnss_common_hisi \
     libgnss_higeo20_1102a \
@@ -1335,9 +1273,6 @@ PRODUCT_PACKAGES += \
     libhivwservice \
     libhuaweicust \
     libhuaweiprocessing \
-    libhw_display_effect \
-    libhw_display_test \
-    libhwdisplay.default \
     libhwlog \
     libhwwifi-hal \
     libimonitor \
@@ -1357,8 +1292,6 @@ PRODUCT_PACKAGES += \
     libperfhub_service \
     libpf_customize_hisi \
     libpf_oneimage_hisi \
-    libpf_rotate_hisi \
-    libracoon2 \
     libril \
     librilutils \
     libsamsungpdaflib \
@@ -1368,10 +1301,8 @@ PRODUCT_PACKAGES += \
     libssl-v29 \
     libstagefrighthw_vendor \
     libstdc++_ppa \
-    libstorekeybox \
     libstp \
     libteec_vendor \
-    libthpinterface \
     libaudio_custom \
     libaudio_custom_v2 \
     libaudio_utils \
@@ -1730,9 +1661,6 @@ PRODUCT_PACKAGES += \
     sensors.default_vendor \
     skhynix_luna_engine \
     sound_trigger.primary.default_vendor \
-    vendor.huawei.hardware.activity_recognition@1.0 \
-    vendor.huawei.hardware.activity_recognition@1.1 \
-    vendor.huawei.hardware.activity_recognition@1.1-impl \
     vendor.huawei.hardware.ai@1.0 \
     vendor.huawei.hardware.ai@1.1 \
     vendor.huawei.hardware.ai@1.2 \
@@ -1764,30 +1692,13 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.graphics.mediacomm@2.0 \
     vendor.huawei.hardware.graphics.mediacomm@2.0-impl \
     vendor.huawei.hardware.graphics.mediacomm@2.1 \
-    vendor.huawei.hardware.hinetmanager@1.0 \
     vendor.huawei.hardware.hisiradio@1.0 \
     vendor.huawei.hardware.hisiradio@1.1 \
     vendor.huawei.hardware.hisiradio@1.2 \
     vendor.huawei.hardware.hisiradio@1.3 \
-    vendor.huawei.hardware.hisupl@1.0 \
-    vendor.huawei.hardware.hisupl@1.0-impl \
-    vendor.huawei.hardware.huaweiantitheft@1.0 \
-    vendor.huawei.hardware.huaweisigntool@1.0 \
     vendor.huawei.hardware.hwdisplay.displayengine@1.0 \
     vendor.huawei.hardware.hwdisplay.displayengine@1.1 \
     vendor.huawei.hardware.hwdisplay.displayengine@1.2 \
-    vendor.huawei.hardware.hwdisplay.displayengine@1.2-impl \
-    vendor.huawei.hardware.hwdisplay@1.0 \
-    vendor.huawei.hardware.hwdisplay@1.0-impl \
-    vendor.huawei.hardware.hwstp@1.0 \
-    vendor.huawei.hardware.iked@1.0 \
-    vendor.huawei.hardware.libteec@3.0 \
-    vendor.huawei.hardware.libteec@3.0-impl \
-    vendor.huawei.hardware.modemchr@1.0 \
-    vendor.huawei.hardware.modempatch@1.0 \
-    vendor.huawei.hardware.nfc@1.0 \
-    vendor.huawei.hardware.otasimlock@1.0 \
-    vendor.huawei.hardware.otasimlock@1.1 \
     vendor.huawei.hardware.perfgenius@2.0 \
     vendor.huawei.hardware.perfgenius@2.0-impl \
     vendor.huawei.hardware.radio.chr@1.0 \
@@ -1798,47 +1709,24 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.radio@2.0 \
     vendor.huawei.hardware.sensors@1.0 \
     vendor.huawei.hardware.sensors@1.0-impl \
-    vendor.huawei.hardware.tp@1.0 \
-    vendor.huawei.hardware.tp@1.0-impl \
     vendor.huawei.hardware.wifi@1.0 \
     vendor.huawei.hardware.wifi@1.1 \
     vendor.huawei.hardware.wifi@1.1-impl \
     vendor.huawei.hardware.wifi.supplicant@3.0 \
     CameraDaemon \
-    activity_recognition_service \
     android.hardware.drm@1.2-service.widevine_vendor \
-    aptouch_daemon \
-    atcmdserver \
     fusion_daemon \
-    gnss_watchlssd_thirdparty_with_gal \
     hiaiserver \
     hignss_1102a \
-    hinetmanager \
-    hisecd \
-    hivwserver \
-    iked \
     mac_addr_normalization \
-    modemchr \
-    oam_hisi \
-    octty \
     oeminfo_nvm_server \
     rild \
-    secure_storage \
     start_connectivity_hi1102a \
     teecd \
-    tpd \
     vendor.huawei.hardware.gnss@2.0-service \
     vendor.huawei.hardware.graphics.mediacomm@2.0-service \
-    vendor.huawei.hardware.hisupl@1.0-service \
-    vendor.huawei.hardware.hwdisplay.displayengine@1.2-service \
-    vendor.huawei.hardware.hwdisplay@1.0-service \
-    vendor.huawei.hardware.hwsecurity-service \
-    vendor.huawei.hardware.libteec@3.0-service \
-    vendor.huawei.hardware.modempatch@1.0-service \
-    vendor.huawei.hardware.otasimlock@1.1-service \
     vendor.huawei.hardware.perfgenius@2.0-service \
     vendor.huawei.hardware.sensors@1.0-service \
-    vendor.huawei.hardware.tp@1.0-service \
     vendor.huawei.hardware.wifi@1.1-service \
     wpa_supplicant_hisi \
     vulkan.kirin710_32 \
