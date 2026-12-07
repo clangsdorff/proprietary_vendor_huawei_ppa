@@ -1039,7 +1039,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.perfgenius@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.perfgenius@2.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.wifi@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.wifi@1.1-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/balong/FieldTest.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/balong/FieldTest.cfg \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/balong/basic_name:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/balong/basic_name \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/bbp_sample.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/bbp_sample.cfg \
@@ -1273,7 +1272,6 @@ PRODUCT_PACKAGES += \
     libhuaweicust \
     libhuaweiprocessing \
     libhwlog \
-    libhwwifi-hal \
     libimonitor \
     libmediacomm@2.0-client \
     libmegface_facepp \
@@ -1310,9 +1308,6 @@ PRODUCT_PACKAGES += \
     libsmartpakit \
     libtinyxml2-v29 \
     libui-v29 \
-    libwifi-hal_ppa \
-    libwifi_bcm \
-    libwifi_ext.default \
     libwifi_wapi_hisi \
     libxcollie \
     ppa_odm_etc_nolint_0 \
@@ -1706,9 +1701,6 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.radio.ims@1.2 \
     vendor.huawei.hardware.radio@2.0 \
     vendor.huawei.hardware.sensors@1.0 \
-    vendor.huawei.hardware.wifi@1.0 \
-    vendor.huawei.hardware.wifi@1.1 \
-    vendor.huawei.hardware.wifi@1.1-impl \
     vendor.huawei.hardware.wifi.supplicant@3.0 \
     CameraDaemon \
     android.hardware.drm@1.2-service.widevine_vendor \
@@ -1723,7 +1715,6 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.gnss@2.0-service \
     vendor.huawei.hardware.graphics.mediacomm@2.0-service \
     vendor.huawei.hardware.perfgenius@2.0-service \
-    vendor.huawei.hardware.wifi@1.1-service \
     wpa_supplicant_hisi \
     vulkan.kirin710_32 \
     vulkan.kirin710_64
