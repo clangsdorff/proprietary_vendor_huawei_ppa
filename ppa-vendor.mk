@@ -1039,7 +1039,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.perfgenius@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.perfgenius@2.0-service.rc \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.sensors@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.sensors@1.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.wifi@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.wifi@1.1-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/balong/FieldTest.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/balong/FieldTest.cfg \
     vendor/huawei/ppa/proprietary/vendor/etc/modemConfig/balong/basic_name:$(TARGET_COPY_OUT_VENDOR)/etc/modemConfig/balong/basic_name \
@@ -1658,7 +1657,6 @@ PRODUCT_PACKAGES += \
     pq.kirin710.ppa.c645xba \
     pq.kirin710.ppa.c648eoy \
     pq.kirin710.ppa.c648yga \
-    sensors.default_vendor \
     skhynix_luna_engine \
     sound_trigger.primary.default_vendor \
     vendor.huawei.hardware.ai@1.0 \
@@ -1708,7 +1706,6 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.radio.ims@1.2 \
     vendor.huawei.hardware.radio@2.0 \
     vendor.huawei.hardware.sensors@1.0 \
-    vendor.huawei.hardware.sensors@1.0-impl \
     vendor.huawei.hardware.wifi@1.0 \
     vendor.huawei.hardware.wifi@1.1 \
     vendor.huawei.hardware.wifi@1.1-impl \
@@ -1726,7 +1723,6 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.gnss@2.0-service \
     vendor.huawei.hardware.graphics.mediacomm@2.0-service \
     vendor.huawei.hardware.perfgenius@2.0-service \
-    vendor.huawei.hardware.sensors@1.0-service \
     vendor.huawei.hardware.wifi@1.1-service \
     wpa_supplicant_hisi \
     vulkan.kirin710_32 \
