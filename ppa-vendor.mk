@@ -1035,7 +1035,6 @@ PRODUCT_COPY_FILES += \
     vendor/huawei/ppa/proprietary/vendor/etc/hiai/default/ai_framework.xml:$(TARGET_COPY_OUT_VENDOR)/etc/hiai/default/ai_framework.xml \
     vendor/huawei/ppa/proprietary/vendor/etc/hiai/default/ai_server.properties:$(TARGET_COPY_OUT_VENDOR)/etc/hiai/default/ai_server.properties \
     vendor/huawei/ppa/proprietary/vendor/etc/DroidSansFallbackTui.ttf:$(TARGET_COPY_OUT_VENDOR)/etc/DroidSansFallbackTui.ttf \
-    vendor/huawei/ppa/proprietary/vendor/etc/init/android.hardware.drm@1.2-service-lazy.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.2-service-lazy.widevine.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.gnss@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.graphics.mediacomm@2.0-service.rc \
     vendor/huawei/ppa/proprietary/vendor/etc/init/vendor.huawei.hardware.perfgenius@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.huawei.hardware.perfgenius@2.0-service.rc \
@@ -1279,7 +1278,6 @@ PRODUCT_PACKAGES += \
     libmmpa \
     libmpbase \
     libmrc_cg_beauty \
-    libmultidrm \
     libnvme \
     liboemcrypto_vendor \
     liboeminfo \
@@ -1703,7 +1701,7 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.sensors@1.0 \
     vendor.huawei.hardware.wifi.supplicant@3.0 \
     CameraDaemon \
-    android.hardware.drm@1.2-service.widevine_vendor \
+    com.google.android.widevine.nonupdatable \
     fusion_daemon \
     hiaiserver \
     hignss_1102a \
@@ -1716,5 +1714,4 @@ PRODUCT_PACKAGES += \
     vendor.huawei.hardware.graphics.mediacomm@2.0-service \
     vendor.huawei.hardware.perfgenius@2.0-service \
     wpa_supplicant_hisi \
-    vulkan.kirin710_32 \
     vulkan.kirin710_64
