@@ -1294,7 +1294,6 @@ PRODUCT_PACKAGES += \
     libsl_fp_nosec \
     libsl_fp_prepro \
     libssl-v29 \
-    libstagefrighthw_vendor \
     libstdc++_ppa \
     libstp \
     libteec_vendor \
